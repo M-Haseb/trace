@@ -11,7 +11,7 @@ window.TRACE_CONFIG = {
      Example: "https://trace-api.onrender.com" */
   API_BASE_URL: /^(localhost|127\.0\.0\.1)?$/.test(window.location.hostname)
     ? "http://localhost:8000"                  // running on your own computer
-    : "https://server-address-not-set.invalid", // put the live server address here
+    : "https://trace-five-lilac.vercel.app",     // the live server
 
   /* true  = answers come from mock.js, no server needed.
      false = answers come from API_BASE_URL. Adding ?mock to the address forces mock mode. */
