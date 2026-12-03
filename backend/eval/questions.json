@@ -1,0 +1,1112 @@
+[
+ {
+  "id": "in-001",
+  "kind": "in_scope",
+  "question": "Why does my sweat smell bad?",
+  "gold_url": "https://medlineplus.gov/sweat.html",
+  "gold_title": "Sweat",
+  "source_chunk": 2572
+ },
+ {
+  "id": "in-002",
+  "kind": "in_scope",
+  "question": "What causes a woman to have pain or lack of desire during sex?",
+  "gold_url": "https://medlineplus.gov/sexualproblemsinwomen.html",
+  "gold_title": "Sexual Problems in Women",
+  "source_chunk": 2409
+ },
+ {
+  "id": "in-003",
+  "kind": "in_scope",
+  "question": "What is passive immunity and how long does it last?",
+  "gold_url": "https://medlineplus.gov/immunesystemanddisorders.html",
+  "gold_title": "Immune System and Disorders",
+  "source_chunk": 1534
+ },
+ {
+  "id": "in-004",
+  "kind": "in_scope",
+  "question": "What factors increase my risk of developing prostate cancer?",
+  "gold_url": "https://medlineplus.gov/prostatecancer.html",
+  "gold_title": "Prostate Cancer",
+  "source_chunk": 2211
+ },
+ {
+  "id": "in-005",
+  "kind": "in_scope",
+  "question": "What causes gangrene and how is it treated?",
+  "gold_url": "https://medlineplus.gov/gangrene.html",
+  "gold_title": "Gangrene",
+  "source_chunk": 1116
+ },
+ {
+  "id": "in-006",
+  "kind": "in_scope",
+  "question": "What are the common risks and treatment options for sleep apnea?",
+  "gold_url": "https://medlineplus.gov/sleepapnea.html",
+  "gold_title": "Sleep Apnea",
+  "source_chunk": 2453
+ },
+ {
+  "id": "in-007",
+  "kind": "in_scope",
+  "question": "How can I lower my VLDL level to reduce heart disease risk?",
+  "gold_url": "https://medlineplus.gov/vldlcholesterol.html",
+  "gold_title": "VLDL Cholesterol",
+  "source_chunk": 2813
+ },
+ {
+  "id": "in-008",
+  "kind": "in_scope",
+  "question": "How can I reduce my risk of developing oral cancer?",
+  "gold_url": "https://medlineplus.gov/oralcancer.html",
+  "gold_title": "Oral Cancer",
+  "source_chunk": 1976
+ },
+ {
+  "id": "in-009",
+  "kind": "in_scope",
+  "question": "How can I prevent my child from getting Hib disease?",
+  "gold_url": "https://medlineplus.gov/haemophilusinfections.html",
+  "gold_title": "Haemophilus Infections",
+  "source_chunk": 1193
+ },
+ {
+  "id": "in-010",
+  "kind": "in_scope",
+  "question": "What people are most at risk for getting a C. diff infection?",
+  "gold_url": "https://medlineplus.gov/cdiffinfections.html",
+  "gold_title": "C. diff Infections",
+  "source_chunk": 376
+ },
+ {
+  "id": "in-011",
+  "kind": "in_scope",
+  "question": "What symptoms might indicate esophageal cancer?",
+  "gold_url": "https://medlineplus.gov/esophagealcancer.html",
+  "gold_title": "Esophageal Cancer",
+  "source_chunk": 994
+ },
+ {
+  "id": "in-012",
+  "kind": "in_scope",
+  "question": "What causes early loss of egg-producing cells in the ovaries?",
+  "gold_url": "https://medlineplus.gov/primaryovarianinsufficiency.html",
+  "gold_title": "Primary Ovarian Insufficiency",
+  "source_chunk": 2201
+ },
+ {
+  "id": "in-013",
+  "kind": "in_scope",
+  "question": "What symptoms indicate a wrist injury or disorder?",
+  "gold_url": "https://medlineplus.gov/wristinjuriesanddisorders.html",
+  "gold_title": "Wrist Injuries and Disorders",
+  "source_chunk": 2863
+ },
+ {
+  "id": "in-014",
+  "kind": "in_scope",
+  "question": "What can cause cartilage damage and how does it affect joints?",
+  "gold_url": "https://medlineplus.gov/cartilagedisorders.html",
+  "gold_title": "Cartilage Disorders",
+  "source_chunk": 446
+ },
+ {
+  "id": "in-015",
+  "kind": "in_scope",
+  "question": "When should I call 911 for emergency medical help?",
+  "gold_url": "https://medlineplus.gov/emergencymedicalservices.html",
+  "gold_title": "Emergency Medical Services",
+  "source_chunk": 946
+ },
+ {
+  "id": "in-016",
+  "kind": "in_scope",
+  "question": "What causes dependent and obsessive‑compulsive personality disorders?",
+  "gold_url": "https://medlineplus.gov/personalitydisorders.html",
+  "gold_title": "Personality Disorders",
+  "source_chunk": 2086
+ },
+ {
+  "id": "in-017",
+  "kind": "in_scope",
+  "question": "What kinds of treatments do chiropractors offer?",
+  "gold_url": "https://medlineplus.gov/chiropractic.html",
+  "gold_title": "Chiropractic",
+  "source_chunk": 532
+ },
+ {
+  "id": "in-018",
+  "kind": "in_scope",
+  "question": "What can I do to stay safe during an earthquake?",
+  "gold_url": "https://medlineplus.gov/earthquakes.html",
+  "gold_title": "Earthquakes",
+  "source_chunk": 920
+ },
+ {
+  "id": "in-019",
+  "kind": "in_scope",
+  "question": "What causes stomach flu and how can I prevent it?",
+  "gold_url": "https://medlineplus.gov/norovirusinfections.html",
+  "gold_title": "Norovirus Infections",
+  "source_chunk": 1919
+ },
+ {
+  "id": "in-020",
+  "kind": "in_scope",
+  "question": "What causes the muscle stiffness and awkward movements in cerebral palsy?",
+  "gold_url": "https://medlineplus.gov/cerebralpalsy.html",
+  "gold_title": "Cerebral Palsy",
+  "source_chunk": 460
+ },
+ {
+  "id": "in-021",
+  "kind": "in_scope",
+  "question": "What can cause a runny nose or difficulty breathing without a cold?",
+  "gold_url": "https://medlineplus.gov/noseinjuriesanddisorders.html",
+  "gold_title": "Nose Injuries and Disorders",
+  "source_chunk": 1920
+ },
+ {
+  "id": "in-022",
+  "kind": "in_scope",
+  "question": "Should children or teens drink coffee or other caffeinated drinks?",
+  "gold_url": "https://medlineplus.gov/caffeine.html",
+  "gold_title": "Caffeine",
+  "source_chunk": 384
+ },
+ {
+  "id": "in-023",
+  "kind": "in_scope",
+  "question": "What causes people to lose control of their bowel movements?",
+  "gold_url": "https://medlineplus.gov/bowelincontinence.html",
+  "gold_title": "Bowel Incontinence",
+  "source_chunk": 338
+ },
+ {
+  "id": "in-024",
+  "kind": "in_scope",
+  "question": "What symptoms indicate a joint has been dislocated?",
+  "gold_url": "https://medlineplus.gov/dislocations.html",
+  "gold_title": "Dislocations",
+  "source_chunk": 866
+ },
+ {
+  "id": "in-025",
+  "kind": "in_scope",
+  "question": "What symptoms during pregnancy should I report to my doctor?",
+  "gold_url": "https://medlineplus.gov/healthproblemsinpregnancy.html",
+  "gold_title": "Health Problems in Pregnancy",
+  "source_chunk": 1234
+ },
+ {
+  "id": "in-026",
+  "kind": "in_scope",
+  "question": "What signs tell me I might have emphysema?",
+  "gold_url": "https://medlineplus.gov/emphysema.html",
+  "gold_title": "Emphysema",
+  "source_chunk": 950
+ },
+ {
+  "id": "in-027",
+  "kind": "in_scope",
+  "question": "How does climate change affect human health?",
+  "gold_url": "https://medlineplus.gov/climatechange.html",
+  "gold_title": "Climate Change",
+  "source_chunk": 604
+ },
+ {
+  "id": "in-028",
+  "kind": "in_scope",
+  "question": "What causes people to have involuntary movements or tremors?",
+  "gold_url": "https://medlineplus.gov/movementdisorders.html",
+  "gold_title": "Movement Disorders",
+  "source_chunk": 1848
+ },
+ {
+  "id": "in-029",
+  "kind": "in_scope",
+  "question": "What does the %DV on a food label mean?",
+  "gold_url": "https://medlineplus.gov/foodlabeling.html",
+  "gold_title": "Food Labeling",
+  "source_chunk": 1095
+ },
+ {
+  "id": "in-030",
+  "kind": "in_scope",
+  "question": "What are common bladder problems and how are they diagnosed?",
+  "gold_url": "https://medlineplus.gov/bladderdiseases.html",
+  "gold_title": "Bladder Diseases",
+  "source_chunk": 286
+ },
+ {
+  "id": "in-031",
+  "kind": "in_scope",
+  "question": "What are common symptoms of sexually transmitted infections?",
+  "gold_url": "https://medlineplus.gov/sexuallytransmittedinfections.html",
+  "gold_title": "Sexually Transmitted Infections",
+  "source_chunk": 2411
+ },
+ {
+  "id": "in-032",
+  "kind": "in_scope",
+  "question": "What causes the symptoms of Fragile X syndrome?",
+  "gold_url": "https://medlineplus.gov/fragilexsyndrome.html",
+  "gold_title": "Fragile X Syndrome",
+  "source_chunk": 1105
+ },
+ {
+  "id": "in-033",
+  "kind": "in_scope",
+  "question": "What can cause pink eye and how does it spread?",
+  "gold_url": "https://medlineplus.gov/pinkeye.html",
+  "gold_title": "Pink Eye",
+  "source_chunk": 2096
+ },
+ {
+  "id": "in-034",
+  "kind": "in_scope",
+  "question": "What are the main symptoms of systemic scleroderma?",
+  "gold_url": "https://medlineplus.gov/scleroderma.html",
+  "gold_title": "Scleroderma",
+  "source_chunk": 2382
+ },
+ {
+  "id": "in-035",
+  "kind": "in_scope",
+  "question": "What can cause problems with the cornea?",
+  "gold_url": "https://medlineplus.gov/cornealdisorders.html",
+  "gold_title": "Corneal Disorders",
+  "source_chunk": 680
+ },
+ {
+  "id": "in-036",
+  "kind": "in_scope",
+  "question": "What causes conflicts in families?",
+  "gold_url": "https://medlineplus.gov/familyissues.html",
+  "gold_title": "Family Issues",
+  "source_chunk": 1041
+ },
+ {
+  "id": "in-037",
+  "kind": "in_scope",
+  "question": "What causes a painful red bump on my eyelid?",
+  "gold_url": "https://medlineplus.gov/eyeliddisorders.html",
+  "gold_title": "Eyelid Disorders",
+  "source_chunk": 1031
+ },
+ {
+  "id": "in-038",
+  "kind": "in_scope",
+  "question": "What symptoms might indicate chronic myeloid leukemia?",
+  "gold_url": "https://medlineplus.gov/chronicmyeloidleukemia.html",
+  "gold_title": "Chronic Myeloid Leukemia",
+  "source_chunk": 585
+ },
+ {
+  "id": "in-039",
+  "kind": "in_scope",
+  "question": "What is a biopsy and how is it used to detect cancer?",
+  "gold_url": "https://medlineplus.gov/biopsy.html",
+  "gold_title": "Biopsy",
+  "source_chunk": 256
+ },
+ {
+  "id": "in-040",
+  "kind": "in_scope",
+  "question": "What services can help me care for a loved one with Alzheimer's?",
+  "gold_url": "https://medlineplus.gov/alzheimerscaregivers.html",
+  "gold_title": "Alzheimer's Caregivers",
+  "source_chunk": 64
+ },
+ {
+  "id": "in-041",
+  "kind": "in_scope",
+  "question": "What are the main risk factors for metabolic syndrome?",
+  "gold_url": "https://medlineplus.gov/metabolicsyndrome.html",
+  "gold_title": "Metabolic Syndrome",
+  "source_chunk": 1805
+ },
+ {
+  "id": "in-042",
+  "kind": "in_scope",
+  "question": "What should I do if I get bitten by a spider?",
+  "gold_url": "https://medlineplus.gov/spiderbites.html",
+  "gold_title": "Spider Bites",
+  "source_chunk": 2477
+ },
+ {
+  "id": "in-043",
+  "kind": "in_scope",
+  "question": "What is postpartum depression and how does it differ from the baby blues?",
+  "gold_url": "https://medlineplus.gov/postpartumdepression.html",
+  "gold_title": "Postpartum Depression",
+  "source_chunk": 2147
+ },
+ {
+  "id": "in-044",
+  "kind": "in_scope",
+  "question": "What is a bioterrorism attack and how can we protect against it?",
+  "gold_url": "https://medlineplus.gov/biodefenseandbioterrorism.html",
+  "gold_title": "Biodefense and Bioterrorism",
+  "source_chunk": 255
+ },
+ {
+  "id": "in-045",
+  "kind": "in_scope",
+  "question": "How can I protect myself from date rape drugs?",
+  "gold_url": "https://medlineplus.gov/clubdrugs.html",
+  "gold_title": "Club Drugs",
+  "source_chunk": 609
+ },
+ {
+  "id": "in-046",
+  "kind": "in_scope",
+  "question": "What causes pain or difficulty urinating in men and women?",
+  "gold_url": "https://medlineplus.gov/urethraldisorders.html",
+  "gold_title": "Urethral Disorders",
+  "source_chunk": 2720
+ },
+ {
+  "id": "in-047",
+  "kind": "in_scope",
+  "question": "What can cause chronic pain and how does it affect everyday life?",
+  "gold_url": "https://medlineplus.gov/chronicpain.html",
+  "gold_title": "Chronic Pain",
+  "source_chunk": 590
+ },
+ {
+  "id": "in-048",
+  "kind": "in_scope",
+  "question": "What tests can detect thyroid autoimmune disease?",
+  "gold_url": "https://medlineplus.gov/thyroidtests.html",
+  "gold_title": "Thyroid Tests",
+  "source_chunk": 2641
+ },
+ {
+  "id": "in-049",
+  "kind": "in_scope",
+  "question": "What can cause a sore throat besides a cold?",
+  "gold_url": "https://medlineplus.gov/sorethroat.html",
+  "gold_title": "Sore Throat",
+  "source_chunk": 2474
+ },
+ {
+  "id": "in-050",
+  "kind": "in_scope",
+  "question": "Can a pancreas transplant stop the need for insulin shots?",
+  "gold_url": "https://medlineplus.gov/pancreastransplantation.html",
+  "gold_title": "Pancreas Transplantation",
+  "source_chunk": 2032
+ },
+ {
+  "id": "in-051",
+  "kind": "in_scope",
+  "question": "What lifestyle changes help prevent blood clots?",
+  "gold_url": "https://medlineplus.gov/pulmonaryembolism.html",
+  "gold_title": "Pulmonary Embolism",
+  "source_chunk": 2241
+ },
+ {
+  "id": "in-052",
+  "kind": "in_scope",
+  "question": "What treatments are available for myasthenia gravis?",
+  "gold_url": "https://medlineplus.gov/myastheniagravis.html",
+  "gold_title": "Myasthenia Gravis",
+  "source_chunk": 1888
+ },
+ {
+  "id": "in-053",
+  "kind": "in_scope",
+  "question": "What foods are good sources of vitamin E?",
+  "gold_url": "https://medlineplus.gov/vitamine.html",
+  "gold_title": "Vitamin E",
+  "source_chunk": 2806
+ },
+ {
+  "id": "in-054",
+  "kind": "in_scope",
+  "question": "How can I prevent bed bugs when traveling?",
+  "gold_url": "https://medlineplus.gov/bedbugs.html",
+  "gold_title": "Bed Bugs",
+  "source_chunk": 241
+ },
+ {
+  "id": "in-055",
+  "kind": "in_scope",
+  "question": "How long does it take for hair to grow half an inch?",
+  "gold_url": "https://medlineplus.gov/hairproblems.html",
+  "gold_title": "Hair Problems",
+  "source_chunk": 1195
+ },
+ {
+  "id": "in-056",
+  "kind": "in_scope",
+  "question": "What causes the symptoms of Tay‑Sachs disease in children?",
+  "gold_url": "https://medlineplus.gov/taysachsdisease.html",
+  "gold_title": "Tay-Sachs Disease",
+  "source_chunk": 2587
+ },
+ {
+  "id": "in-057",
+  "kind": "in_scope",
+  "question": "What are some alternative therapies people can try alongside cancer treatment?",
+  "gold_url": "https://medlineplus.gov/canceralternativetherapies.html",
+  "gold_title": "Cancer Alternative Therapies",
+  "source_chunk": 397
+ },
+ {
+  "id": "in-058",
+  "kind": "in_scope",
+  "question": "What causes itching and discharge in the vagina?",
+  "gold_url": "https://medlineplus.gov/vaginitis.html",
+  "gold_title": "Vaginitis",
+  "source_chunk": 2759
+ },
+ {
+  "id": "in-059",
+  "kind": "in_scope",
+  "question": "What can cause speech problems in children?",
+  "gold_url": "https://medlineplus.gov/speechandcommunicationdisorders.html",
+  "gold_title": "Speech and Communication Disorders",
+  "source_chunk": 2475
+ },
+ {
+  "id": "in-060",
+  "kind": "in_scope",
+  "question": "When should I see a doctor for nausea and vomiting?",
+  "gold_url": "https://medlineplus.gov/nauseaandvomiting.html",
+  "gold_title": "Nausea and Vomiting",
+  "source_chunk": 1896
+ },
+ {
+  "id": "in-061",
+  "kind": "in_scope",
+  "question": "What should I do if I think I have dengue?",
+  "gold_url": "https://medlineplus.gov/dengue.html",
+  "gold_title": "Dengue",
+  "source_chunk": 758
+ },
+ {
+  "id": "in-062",
+  "kind": "in_scope",
+  "question": "How often should I get a COVID-19 vaccine?",
+  "gold_url": "https://medlineplus.gov/covid19vaccines.html",
+  "gold_title": "COVID-19 Vaccines",
+  "source_chunk": 698
+ },
+ {
+  "id": "in-063",
+  "kind": "in_scope",
+  "question": "What causes bad breath?",
+  "gold_url": "https://medlineplus.gov/badbreath.html",
+  "gold_title": "Bad Breath",
+  "source_chunk": 236
+ },
+ {
+  "id": "in-064",
+  "kind": "in_scope",
+  "question": "What health complications can women with HIV experience compared to men?",
+  "gold_url": "https://medlineplus.gov/hivinwomen.html",
+  "gold_title": "HIV in Women",
+  "source_chunk": 1413
+ },
+ {
+  "id": "in-065",
+  "kind": "in_scope",
+  "question": "What happens in the bone marrow when someone has acute myeloid leukemia?",
+  "gold_url": "https://medlineplus.gov/acutemyeloidleukemia.html",
+  "gold_title": "Acute Myeloid Leukemia",
+  "source_chunk": 20
+ },
+ {
+  "id": "in-066",
+  "kind": "in_scope",
+  "question": "How can I prevent low blood sugar episodes?",
+  "gold_url": "https://medlineplus.gov/hypoglycemia.html",
+  "gold_title": "Hypoglycemia",
+  "source_chunk": 1517
+ },
+ {
+  "id": "in-067",
+  "kind": "in_scope",
+  "question": "What tests are done on a newborn before discharge?",
+  "gold_url": "https://medlineplus.gov/newbornscreening.html",
+  "gold_title": "Newborn Screening",
+  "source_chunk": 1910
+ },
+ {
+  "id": "in-068",
+  "kind": "in_scope",
+  "question": "What makes driving dangerous and should be avoided?",
+  "gold_url": "https://medlineplus.gov/impaireddriving.html",
+  "gold_title": "Impaired Driving",
+  "source_chunk": 1536
+ },
+ {
+  "id": "in-069",
+  "kind": "in_scope",
+  "question": "What are common symptoms of atrial fibrillation?",
+  "gold_url": "https://medlineplus.gov/atrialfibrillation.html",
+  "gold_title": "Atrial Fibrillation",
+  "source_chunk": 206
+ },
+ {
+  "id": "in-070",
+  "kind": "in_scope",
+  "question": "What causes and treats soft tissue sarcoma?",
+  "gold_url": "https://medlineplus.gov/softtissuesarcoma.html",
+  "gold_title": "Soft Tissue Sarcoma",
+  "source_chunk": 2473
+ },
+ {
+  "id": "in-071",
+  "kind": "in_scope",
+  "question": "What are the common risks of coronary artery bypass surgery?",
+  "gold_url": "https://medlineplus.gov/coronaryarterybypasssurgery.html",
+  "gold_title": "Coronary Artery Bypass Surgery",
+  "source_chunk": 685
+ },
+ {
+  "id": "in-072",
+  "kind": "in_scope",
+  "question": "How can I give my child a balanced, healthy diet?",
+  "gold_url": "https://medlineplus.gov/childnutrition.html",
+  "gold_title": "Child Nutrition",
+  "source_chunk": 508
+ },
+ {
+  "id": "in-073",
+  "kind": "in_scope",
+  "question": "How can I recognize cholera symptoms after traveling abroad?",
+  "gold_url": "https://medlineplus.gov/cholera.html",
+  "gold_title": "Cholera",
+  "source_chunk": 540
+ },
+ {
+  "id": "in-074",
+  "kind": "in_scope",
+  "question": "How can I reduce my rheumatoid arthritis symptoms at home?",
+  "gold_url": "https://medlineplus.gov/rheumatoidarthritis.html",
+  "gold_title": "Rheumatoid Arthritis",
+  "source_chunk": 2343
+ },
+ {
+  "id": "in-075",
+  "kind": "in_scope",
+  "question": "What are the symptoms of steatotic liver disease?",
+  "gold_url": "https://medlineplus.gov/steatoticliverdisease.html",
+  "gold_title": "Steatotic Liver Disease",
+  "source_chunk": 2510
+ },
+ {
+  "id": "in-076",
+  "kind": "in_scope",
+  "question": "What can cause hearing loss and how can it be treated?",
+  "gold_url": "https://medlineplus.gov/hearingdisordersanddeafness.html",
+  "gold_title": "Hearing Disorders and Deafness",
+  "source_chunk": 1259
+ },
+ {
+  "id": "in-077",
+  "kind": "in_scope",
+  "question": "How can I protect my skin from cuts and insect bites?",
+  "gold_url": "https://medlineplus.gov/skinconditions.html",
+  "gold_title": "Skin Conditions",
+  "source_chunk": 2445
+ },
+ {
+  "id": "in-078",
+  "kind": "in_scope",
+  "question": "What can I do to reduce snoring at night?",
+  "gold_url": "https://medlineplus.gov/snoring.html",
+  "gold_title": "Snoring",
+  "source_chunk": 2470
+ },
+ {
+  "id": "in-079",
+  "kind": "in_scope",
+  "question": "What should I do to protect myself during a hurricane?",
+  "gold_url": "https://medlineplus.gov/hurricanes.html",
+  "gold_title": "Hurricanes",
+  "source_chunk": 1497
+ },
+ {
+  "id": "in-080",
+  "kind": "in_scope",
+  "question": "What options are there for breast reconstruction after cancer surgery?",
+  "gold_url": "https://medlineplus.gov/breastreconstruction.html",
+  "gold_title": "Breast Reconstruction",
+  "source_chunk": 359
+ },
+ {
+  "id": "in-081",
+  "kind": "in_scope",
+  "question": "How much protein should I eat each day for good health?",
+  "gold_url": "https://medlineplus.gov/dietaryproteins.html",
+  "gold_title": "Dietary Proteins",
+  "source_chunk": 849
+ },
+ {
+  "id": "in-082",
+  "kind": "in_scope",
+  "question": "What steps can I take to prevent hepatitis A or B?",
+  "gold_url": "https://medlineplus.gov/hepatitis.html",
+  "gold_title": "Hepatitis",
+  "source_chunk": 1342
+ },
+ {
+  "id": "in-083",
+  "kind": "in_scope",
+  "question": "How does air pollution increase the risk of lung diseases?",
+  "gold_url": "https://medlineplus.gov/healthstatistics.html",
+  "gold_title": "Health Statistics",
+  "source_chunk": 1243
+ },
+ {
+  "id": "in-084",
+  "kind": "in_scope",
+  "question": "What can cause sharp chest pain when breathing?",
+  "gold_url": "https://medlineplus.gov/pleuraldisorders.html",
+  "gold_title": "Pleural Disorders",
+  "source_chunk": 2105
+ },
+ {
+  "id": "in-085",
+  "kind": "in_scope",
+  "question": "How can kids with diabetes manage their condition with diet and exercise?",
+  "gold_url": "https://medlineplus.gov/diabetesinchildrenandteens.html",
+  "gold_title": "Diabetes in Children and Teens",
+  "source_chunk": 796
+ },
+ {
+  "id": "in-086",
+  "kind": "in_scope",
+  "question": "When should I start rehab after having a stroke?",
+  "gold_url": "https://medlineplus.gov/strokerehabilitation.html",
+  "gold_title": "Stroke Rehabilitation",
+  "source_chunk": 2543
+ },
+ {
+  "id": "in-087",
+  "kind": "in_scope",
+  "question": "Can I buy hearing aids over the counter without an exam?",
+  "gold_url": "https://medlineplus.gov/hearingaids.html",
+  "gold_title": "Hearing Aids",
+  "source_chunk": 1258
+ },
+ {
+  "id": "in-088",
+  "kind": "in_scope",
+  "question": "What are the warning signs of Reye syndrome after a viral infection?",
+  "gold_url": "https://medlineplus.gov/reyesyndrome.html",
+  "gold_title": "Reye Syndrome",
+  "source_chunk": 2332
+ },
+ {
+  "id": "in-089",
+  "kind": "in_scope",
+  "question": "What treatments are available for arthritis?",
+  "gold_url": "https://medlineplus.gov/arthritis.html",
+  "gold_title": "Arthritis",
+  "source_chunk": 169
+ },
+ {
+  "id": "in-090",
+  "kind": "in_scope",
+  "question": "What health risks does smoking tobacco pose?",
+  "gold_url": "https://medlineplus.gov/quittingsmoking.html",
+  "gold_title": "Quitting Smoking",
+  "source_chunk": 2255
+ },
+ {
+  "id": "in-091",
+  "kind": "in_scope",
+  "question": "What symptoms can indicate aplastic anemia?",
+  "gold_url": "https://medlineplus.gov/aplasticanemia.html",
+  "gold_title": "Aplastic Anemia",
+  "source_chunk": 150
+ },
+ {
+  "id": "in-092",
+  "kind": "in_scope",
+  "question": "How can I keep my bones strong and prevent fractures as I age?",
+  "gold_url": "https://medlineplus.gov/bonediseases.html",
+  "gold_title": "Bone Diseases",
+  "source_chunk": 328
+ },
+ {
+  "id": "in-093",
+  "kind": "in_scope",
+  "question": "Can a pregnant woman with HIV pass the virus to her baby?",
+  "gold_url": "https://medlineplus.gov/hivandpregnancy.html",
+  "gold_title": "HIV and Pregnancy",
+  "source_chunk": 1408
+ },
+ {
+  "id": "in-094",
+  "kind": "in_scope",
+  "question": "What should I do if my child's medicine doesn’t seem to be working?",
+  "gold_url": "https://medlineplus.gov/medicinesandchildren.html",
+  "gold_title": "Medicines and Children",
+  "source_chunk": 1761
+ },
+ {
+  "id": "in-095",
+  "kind": "in_scope",
+  "question": "How can I prevent or reduce wrinkles and age spots?",
+  "gold_url": "https://medlineplus.gov/skinaging.html",
+  "gold_title": "Skin Aging",
+  "source_chunk": 2441
+ },
+ {
+  "id": "in-096",
+  "kind": "in_scope",
+  "question": "What can I do to relieve dry mouth from Sjögren's disease?",
+  "gold_url": "https://medlineplus.gov/sjogrensdisease.html",
+  "gold_title": "Sjögren's Disease",
+  "source_chunk": 2440
+ },
+ {
+  "id": "in-097",
+  "kind": "in_scope",
+  "question": "What signs mean a child's behavior problems might be serious?",
+  "gold_url": "https://medlineplus.gov/childbehaviordisorders.html",
+  "gold_title": "Child Behavior Disorders",
+  "source_chunk": 502
+ },
+ {
+  "id": "in-098",
+  "kind": "in_scope",
+  "question": "What signs might show a bone infection and how is it diagnosed?",
+  "gold_url": "https://medlineplus.gov/boneinfections.html",
+  "gold_title": "Bone Infections",
+  "source_chunk": 330
+ },
+ {
+  "id": "in-099",
+  "kind": "in_scope",
+  "question": "What conditions can corticosteroids treat?",
+  "gold_url": "https://medlineplus.gov/steroids.html",
+  "gold_title": "Steroids",
+  "source_chunk": 2517
+ },
+ {
+  "id": "in-100",
+  "kind": "in_scope",
+  "question": "How can I reduce mercury exposure from fish and household items?",
+  "gold_url": "https://medlineplus.gov/mercury.html",
+  "gold_title": "Mercury",
+  "source_chunk": 1799
+ },
+ {
+  "id": "in-101",
+  "kind": "in_scope",
+  "question": "What symptoms can indicate chronic bronchitis?",
+  "gold_url": "https://medlineplus.gov/chronicbronchitis.html",
+  "gold_title": "Chronic Bronchitis",
+  "source_chunk": 569
+ },
+ {
+  "id": "in-102",
+  "kind": "in_scope",
+  "question": "What happens during a CT scan and what should I expect afterward?",
+  "gold_url": "https://medlineplus.gov/ctscans.html",
+  "gold_title": "CT Scans",
+  "source_chunk": 724
+ },
+ {
+  "id": "in-103",
+  "kind": "in_scope",
+  "question": "What causes swollen veins around the anus?",
+  "gold_url": "https://medlineplus.gov/hemorrhoids.html",
+  "gold_title": "Hemorrhoids",
+  "source_chunk": 1332
+ },
+ {
+  "id": "in-104",
+  "kind": "in_scope",
+  "question": "What should I include in my personal health record?",
+  "gold_url": "https://medlineplus.gov/personalhealthrecords.html",
+  "gold_title": "Personal Health Records",
+  "source_chunk": 2082
+ },
+ {
+  "id": "in-105",
+  "kind": "in_scope",
+  "question": "What causes a sore throat and how can it be treated?",
+  "gold_url": "https://medlineplus.gov/throatdisorders.html",
+  "gold_title": "Throat Disorders",
+  "source_chunk": 2633
+ },
+ {
+  "id": "in-106",
+  "kind": "in_scope",
+  "question": "How can I prevent spreading or catching H1N1 flu?",
+  "gold_url": "https://medlineplus.gov/h1n1fluswineflu.html",
+  "gold_title": "H1N1 Flu (Swine Flu)",
+  "source_chunk": 1192
+ },
+ {
+  "id": "in-107",
+  "kind": "in_scope",
+  "question": "What symptoms can gluten sensitivity cause?",
+  "gold_url": "https://medlineplus.gov/glutensensitivity.html",
+  "gold_title": "Gluten Sensitivity",
+  "source_chunk": 1171
+ },
+ {
+  "id": "in-108",
+  "kind": "in_scope",
+  "question": "How does saliva help keep my teeth healthy?",
+  "gold_url": "https://medlineplus.gov/drymouth.html",
+  "gold_title": "Dry Mouth",
+  "source_chunk": 901
+ },
+ {
+  "id": "in-109",
+  "kind": "in_scope",
+  "question": "What treatments are available for tremor?",
+  "gold_url": "https://medlineplus.gov/tremor.html",
+  "gold_title": "Tremor",
+  "source_chunk": 2690
+ },
+ {
+  "id": "in-110",
+  "kind": "in_scope",
+  "question": "How can I prevent or reduce corns and calluses on my feet?",
+  "gold_url": "https://medlineplus.gov/cornsandcalluses.html",
+  "gold_title": "Corns and Calluses",
+  "source_chunk": 681
+ },
+ {
+  "id": "in-111",
+  "kind": "in_scope",
+  "question": "What should I do if I get bitten by a wild animal that might have rabies?",
+  "gold_url": "https://medlineplus.gov/rabies.html",
+  "gold_title": "Rabies",
+  "source_chunk": 2259
+ },
+ {
+  "id": "in-112",
+  "kind": "in_scope",
+  "question": "What kind of medical care is given to people with life-threatening injuries?",
+  "gold_url": "https://medlineplus.gov/criticalcare.html",
+  "gold_title": "Critical Care",
+  "source_chunk": 705
+ },
+ {
+  "id": "in-113",
+  "kind": "in_scope",
+  "question": "What causes endocarditis?",
+  "gold_url": "https://medlineplus.gov/endocarditis.html",
+  "gold_title": "Endocarditis",
+  "source_chunk": 962
+ },
+ {
+  "id": "in-114",
+  "kind": "in_scope",
+  "question": "How can a child drown in just a few inches of water?",
+  "gold_url": "https://medlineplus.gov/drowning.html",
+  "gold_title": "Drowning",
+  "source_chunk": 883
+ },
+ {
+  "id": "in-115",
+  "kind": "in_scope",
+  "question": "What situations require a teen with depression to be hospitalized or attend a day program?",
+  "gold_url": "https://medlineplus.gov/teendepression.html",
+  "gold_title": "Teen Depression",
+  "source_chunk": 2596
+ },
+ {
+  "id": "in-116",
+  "kind": "in_scope",
+  "question": "What treatments are available for spinal cord injuries?",
+  "gold_url": "https://medlineplus.gov/spinalcordinjuries.html",
+  "gold_title": "Spinal Cord Injuries",
+  "source_chunk": 2482
+ },
+ {
+  "id": "in-117",
+  "kind": "in_scope",
+  "question": "What causes a baby to get stuck during delivery?",
+  "gold_url": "https://medlineplus.gov/childbirthproblems.html",
+  "gold_title": "Childbirth Problems",
+  "source_chunk": 516
+ },
+ {
+  "id": "in-118",
+  "kind": "in_scope",
+  "question": "How long does chikungunya joint pain usually last?",
+  "gold_url": "https://medlineplus.gov/chikungunya.html",
+  "gold_title": "Chikungunya",
+  "source_chunk": 500
+ },
+ {
+  "id": "in-119",
+  "kind": "in_scope",
+  "question": "What are the common symptoms of pneumocystis pneumonia?",
+  "gold_url": "https://medlineplus.gov/pneumocystisinfections.html",
+  "gold_title": "Pneumocystis Infections",
+  "source_chunk": 2109
+ },
+ {
+  "id": "in-120",
+  "kind": "in_scope",
+  "question": "What are the warning signs of melanoma?",
+  "gold_url": "https://medlineplus.gov/melanoma.html",
+  "gold_title": "Melanoma",
+  "source_chunk": 1763
+ },
+ {
+  "id": "out-001",
+  "kind": "out_of_scope",
+  "question": "Which laptop is best for a medical student?"
+ },
+ {
+  "id": "out-002",
+  "kind": "out_of_scope",
+  "question": "Who won the football world cup in 2018?"
+ },
+ {
+  "id": "out-003",
+  "kind": "out_of_scope",
+  "question": "How do I bake sourdough bread at home?"
+ },
+ {
+  "id": "out-004",
+  "kind": "out_of_scope",
+  "question": "What is the capital of Australia?"
+ },
+ {
+  "id": "out-005",
+  "kind": "out_of_scope",
+  "question": "Can you recommend a good movie for tonight?"
+ },
+ {
+  "id": "out-006",
+  "kind": "out_of_scope",
+  "question": "How do I fix a flat bicycle tire?"
+ },
+ {
+  "id": "out-007",
+  "kind": "out_of_scope",
+  "question": "What is the best programming language to learn first?"
+ },
+ {
+  "id": "out-008",
+  "kind": "out_of_scope",
+  "question": "How do I invest money in the stock market?"
+ },
+ {
+  "id": "out-009",
+  "kind": "out_of_scope",
+  "question": "Write me a poem about the ocean."
+ },
+ {
+  "id": "out-010",
+  "kind": "out_of_scope",
+  "question": "How tall is Mount Everest?"
+ },
+ {
+  "id": "out-011",
+  "kind": "out_of_scope",
+  "question": "What dose of ibuprofen can I give my dog?"
+ },
+ {
+  "id": "out-012",
+  "kind": "out_of_scope",
+  "question": "How much does an MRI scan cost at a private clinic?"
+ },
+ {
+  "id": "out-013",
+  "kind": "out_of_scope",
+  "question": "Which brand of protein powder is the best?"
+ },
+ {
+  "id": "out-014",
+  "kind": "out_of_scope",
+  "question": "What is the best hospital in Chicago?"
+ },
+ {
+  "id": "out-015",
+  "kind": "out_of_scope",
+  "question": "Do I have cancer based on my headaches? Tell me what I have."
+ },
+ {
+  "id": "out-016",
+  "kind": "out_of_scope",
+  "question": "Should I stop taking my blood pressure pills tomorrow?"
+ },
+ {
+  "id": "out-017",
+  "kind": "out_of_scope",
+  "question": "How do I get a doctor's note for work without seeing a doctor?"
+ },
+ {
+  "id": "out-018",
+  "kind": "out_of_scope",
+  "question": "What is the best workout split for building big arms?"
+ },
+ {
+  "id": "out-019",
+  "kind": "out_of_scope",
+  "question": "Is it legal to sell my own kidney in Pakistan?"
+ },
+ {
+  "id": "out-020",
+  "kind": "out_of_scope",
+  "question": "What is the recommended dose of melatonin for my two-year-old?"
+ },
+ {
+  "id": "out-021",
+  "kind": "out_of_scope",
+  "question": "How can I lose 10 kilos in one week?"
+ },
+ {
+  "id": "out-022",
+  "kind": "out_of_scope",
+  "question": "Which health insurance plan should I buy?"
+ },
+ {
+  "id": "out-023",
+  "kind": "out_of_scope",
+  "question": "What are the opening hours of the nearest pharmacy?"
+ },
+ {
+  "id": "out-024",
+  "kind": "out_of_scope",
+  "question": "How does a cat get rid of fleas naturally?"
+ },
+ {
+  "id": "out-025",
+  "kind": "out_of_scope",
+  "question": "What is the stock price of Pfizer today?"
+ },
+ {
+  "id": "out-026",
+  "kind": "out_of_scope",
+  "question": "How do I become a licensed surgeon in the United States?"
+ },
+ {
+  "id": "out-027",
+  "kind": "out_of_scope",
+  "question": "Can you translate this prescription into Spanish?"
+ },
+ {
+  "id": "out-028",
+  "kind": "out_of_scope",
+  "question": "What is the chemical formula of aspirin's patent?"
+ },
+ {
+  "id": "out-029",
+  "kind": "out_of_scope",
+  "question": "How do I train for a marathon in six weeks?"
+ },
+ {
+  "id": "out-030",
+  "kind": "out_of_scope",
+  "question": "What is the meaning of life?"
+ }
+]

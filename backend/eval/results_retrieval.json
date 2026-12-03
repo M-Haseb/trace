@@ -1,0 +1,481 @@
+{
+ "questions": 120,
+ "methods": {
+  "keyword": {
+   "hit": {
+    "1": 0.8083333333333333,
+    "3": 0.9333333333333333,
+    "5": 0.9416666666666667
+   },
+   "mrr": 0.8734259259259259
+  },
+  "embedding": {
+   "hit": {
+    "1": 0.9083333333333333,
+    "3": 0.9583333333333334,
+    "5": 0.975
+   },
+   "mrr": 0.9383912037037037
+  },
+  "hybrid": {
+   "hit": {
+    "1": 0.9083333333333333,
+    "3": 0.9583333333333334,
+    "5": 0.9916666666666667
+   },
+   "mrr": 0.9417592592592593
+  }
+ },
+ "misses": {
+  "keyword": [
+   {
+    "id": "in-012",
+    "question": "What causes early loss of egg-producing cells in the ovaries?",
+    "gold": "Primary Ovarian Insufficiency",
+    "top3": [
+     "Female Infertility",
+     "Ovarian Disorders",
+     "Infertility"
+    ]
+   },
+   {
+    "id": "in-019",
+    "question": "What causes stomach flu and how can I prevent it?",
+    "gold": "Norovirus Infections",
+    "top3": [
+     "Gastroenteritis",
+     "Flu",
+     "H1N1 Flu (Swine Flu)"
+    ]
+   },
+   {
+    "id": "in-025",
+    "question": "What symptoms during pregnancy should I report to my doctor?",
+    "gold": "Health Problems in Pregnancy",
+    "top3": [
+     "Infections and Pregnancy",
+     "Zika Virus",
+     "Pregnancy and Substance Use"
+    ]
+   },
+   {
+    "id": "in-039",
+    "question": "What is a biopsy and how is it used to detect cancer?",
+    "gold": "Biopsy",
+    "top3": [
+     "X-Rays",
+     "Head and Neck Cancer",
+     "Colorectal Cancer"
+    ]
+   },
+   {
+    "id": "in-085",
+    "question": "How can kids with diabetes manage their condition with diet and exercise?",
+    "gold": "Diabetes in Children and Teens",
+    "top3": [
+     "Benefits of Exercise",
+     "Diabetes",
+     "Exercise for Children"
+    ]
+   },
+   {
+    "id": "in-092",
+    "question": "How can I keep my bones strong and prevent fractures as I age?",
+    "gold": "Bone Diseases",
+    "top3": [
+     "Fractures",
+     "Bone Density",
+     "Osteoporosis"
+    ]
+   },
+   {
+    "id": "in-098",
+    "question": "What signs might show a bone infection and how is it diagnosed?",
+    "gold": "Bone Infections",
+    "top3": [
+     "Fifth Disease",
+     "Pelvic Pain",
+     "Pneumonia"
+    ]
+   }
+  ],
+  "embedding": [
+   {
+    "id": "in-019",
+    "question": "What causes stomach flu and how can I prevent it?",
+    "gold": "Norovirus Infections",
+    "top3": [
+     "Gastroenteritis",
+     "Gastroenteritis",
+     "Flu"
+    ]
+   },
+   {
+    "id": "in-083",
+    "question": "How does air pollution increase the risk of lung diseases?",
+    "gold": "Health Statistics",
+    "top3": [
+     "Asbestos",
+     "Air Pollution",
+     "COPD"
+    ]
+   },
+   {
+    "id": "in-084",
+    "question": "What can cause sharp chest pain when breathing?",
+    "gold": "Pleural Disorders",
+    "top3": [
+     "Chest Pain",
+     "Endocarditis",
+     "Heart Attack"
+    ]
+   }
+  ],
+  "hybrid": [
+   {
+    "id": "in-083",
+    "question": "How does air pollution increase the risk of lung diseases?",
+    "gold": "Health Statistics",
+    "top3": [
+     "Air Pollution",
+     "Lung Cancer",
+     "Inhalation Injuries"
+    ]
+   }
+  ]
+ },
+ "cutoff_sweep": [
+  {
+   "cutoff": 0.5,
+   "in_scope_answered": 1.0,
+   "off_topic_declined": 0.1
+  },
+  {
+   "cutoff": 0.51,
+   "in_scope_answered": 1.0,
+   "off_topic_declined": 0.13333333333333333
+  },
+  {
+   "cutoff": 0.52,
+   "in_scope_answered": 1.0,
+   "off_topic_declined": 0.2
+  },
+  {
+   "cutoff": 0.53,
+   "in_scope_answered": 1.0,
+   "off_topic_declined": 0.2
+  },
+  {
+   "cutoff": 0.54,
+   "in_scope_answered": 1.0,
+   "off_topic_declined": 0.2
+  },
+  {
+   "cutoff": 0.55,
+   "in_scope_answered": 1.0,
+   "off_topic_declined": 0.26666666666666666
+  },
+  {
+   "cutoff": 0.56,
+   "in_scope_answered": 1.0,
+   "off_topic_declined": 0.3
+  },
+  {
+   "cutoff": 0.57,
+   "in_scope_answered": 1.0,
+   "off_topic_declined": 0.3333333333333333
+  },
+  {
+   "cutoff": 0.58,
+   "in_scope_answered": 1.0,
+   "off_topic_declined": 0.4
+  },
+  {
+   "cutoff": 0.59,
+   "in_scope_answered": 1.0,
+   "off_topic_declined": 0.43333333333333335
+  },
+  {
+   "cutoff": 0.6,
+   "in_scope_answered": 1.0,
+   "off_topic_declined": 0.43333333333333335
+  },
+  {
+   "cutoff": 0.61,
+   "in_scope_answered": 1.0,
+   "off_topic_declined": 0.5666666666666667
+  },
+  {
+   "cutoff": 0.62,
+   "in_scope_answered": 1.0,
+   "off_topic_declined": 0.5666666666666667
+  },
+  {
+   "cutoff": 0.63,
+   "in_scope_answered": 1.0,
+   "off_topic_declined": 0.6
+  },
+  {
+   "cutoff": 0.64,
+   "in_scope_answered": 1.0,
+   "off_topic_declined": 0.6666666666666666
+  },
+  {
+   "cutoff": 0.65,
+   "in_scope_answered": 1.0,
+   "off_topic_declined": 0.7333333333333333
+  },
+  {
+   "cutoff": 0.66,
+   "in_scope_answered": 1.0,
+   "off_topic_declined": 0.7666666666666667
+  },
+  {
+   "cutoff": 0.67,
+   "in_scope_answered": 1.0,
+   "off_topic_declined": 0.8333333333333334
+  },
+  {
+   "cutoff": 0.68,
+   "in_scope_answered": 1.0,
+   "off_topic_declined": 0.9
+  },
+  {
+   "cutoff": 0.69,
+   "in_scope_answered": 1.0,
+   "off_topic_declined": 0.9
+  },
+  {
+   "cutoff": 0.7,
+   "in_scope_answered": 1.0,
+   "off_topic_declined": 0.9
+  },
+  {
+   "cutoff": 0.71,
+   "in_scope_answered": 1.0,
+   "off_topic_declined": 0.9333333333333333
+  },
+  {
+   "cutoff": 0.72,
+   "in_scope_answered": 0.9916666666666667,
+   "off_topic_declined": 0.9333333333333333
+  },
+  {
+   "cutoff": 0.73,
+   "in_scope_answered": 0.9916666666666667,
+   "off_topic_declined": 0.9333333333333333
+  },
+  {
+   "cutoff": 0.74,
+   "in_scope_answered": 0.9666666666666667,
+   "off_topic_declined": 0.9666666666666667
+  },
+  {
+   "cutoff": 0.75,
+   "in_scope_answered": 0.9583333333333334,
+   "off_topic_declined": 0.9666666666666667
+  },
+  {
+   "cutoff": 0.76,
+   "in_scope_answered": 0.9333333333333333,
+   "off_topic_declined": 0.9666666666666667
+  },
+  {
+   "cutoff": 0.77,
+   "in_scope_answered": 0.9083333333333333,
+   "off_topic_declined": 1.0
+  },
+  {
+   "cutoff": 0.78,
+   "in_scope_answered": 0.875,
+   "off_topic_declined": 1.0
+  },
+  {
+   "cutoff": 0.79,
+   "in_scope_answered": 0.8333333333333334,
+   "off_topic_declined": 1.0
+  },
+  {
+   "cutoff": 0.8,
+   "in_scope_answered": 0.7833333333333333,
+   "off_topic_declined": 1.0
+  },
+  {
+   "cutoff": 0.81,
+   "in_scope_answered": 0.725,
+   "off_topic_declined": 1.0
+  },
+  {
+   "cutoff": 0.82,
+   "in_scope_answered": 0.6583333333333333,
+   "off_topic_declined": 1.0
+  },
+  {
+   "cutoff": 0.83,
+   "in_scope_answered": 0.55,
+   "off_topic_declined": 1.0
+  },
+  {
+   "cutoff": 0.84,
+   "in_scope_answered": 0.425,
+   "off_topic_declined": 1.0
+  },
+  {
+   "cutoff": 0.85,
+   "in_scope_answered": 0.3,
+   "off_topic_declined": 1.0
+  }
+ ],
+ "similarity": {
+  "in-001": 0.8294285535812378,
+  "in-002": 0.8402132391929626,
+  "in-003": 0.8056648969650269,
+  "in-004": 0.8653068542480469,
+  "in-005": 0.8600507974624634,
+  "in-006": 0.7990177869796753,
+  "in-007": 0.8450624942779541,
+  "in-008": 0.8240154385566711,
+  "in-009": 0.7654191255569458,
+  "in-010": 0.8344641923904419,
+  "in-011": 0.8360974192619324,
+  "in-012": 0.7771157622337341,
+  "in-013": 0.8817739486694336,
+  "in-014": 0.8545981049537659,
+  "in-015": 0.7841152548789978,
+  "in-016": 0.8580269813537598,
+  "in-017": 0.7991228103637695,
+  "in-018": 0.7731456756591797,
+  "in-019": 0.8320832848548889,
+  "in-020": 0.7821170687675476,
+  "in-021": 0.7651163339614868,
+  "in-022": 0.7377709150314331,
+  "in-023": 0.8325624465942383,
+  "in-024": 0.8175958395004272,
+  "in-025": 0.8061416745185852,
+  "in-026": 0.8130220174789429,
+  "in-027": 0.8717958927154541,
+  "in-028": 0.8913501501083374,
+  "in-029": 0.8770961165428162,
+  "in-030": 0.8329049348831177,
+  "in-031": 0.8269625306129456,
+  "in-032": 0.8522117733955383,
+  "in-033": 0.8560104370117188,
+  "in-034": 0.8437607288360596,
+  "in-035": 0.8000786304473877,
+  "in-036": 0.8060562610626221,
+  "in-037": 0.8148615956306458,
+  "in-038": 0.8765257000923157,
+  "in-039": 0.8617895841598511,
+  "in-040": 0.8331962823867798,
+  "in-041": 0.8718251585960388,
+  "in-042": 0.8377007246017456,
+  "in-043": 0.8835248947143555,
+  "in-044": 0.8355258703231812,
+  "in-045": 0.7825676202774048,
+  "in-046": 0.7670283913612366,
+  "in-047": 0.8721250295639038,
+  "in-048": 0.8428915739059448,
+  "in-049": 0.8667500019073486,
+  "in-050": 0.8142377138137817,
+  "in-051": 0.8455359935760498,
+  "in-052": 0.881750226020813,
+  "in-053": 0.8423499464988708,
+  "in-054": 0.8555911183357239,
+  "in-055": 0.8305310010910034,
+  "in-056": 0.8405674695968628,
+  "in-057": 0.8143758773803711,
+  "in-058": 0.8261022567749023,
+  "in-059": 0.8462525606155396,
+  "in-060": 0.7910967469215393,
+  "in-061": 0.7753950953483582,
+  "in-062": 0.7787452340126038,
+  "in-063": 0.8798542022705078,
+  "in-064": 0.8659349083900452,
+  "in-065": 0.8331656455993652,
+  "in-066": 0.8439406752586365,
+  "in-067": 0.7585113048553467,
+  "in-068": 0.7326325178146362,
+  "in-069": 0.8444193005561829,
+  "in-070": 0.8574775457382202,
+  "in-071": 0.8502078652381897,
+  "in-072": 0.8100910186767578,
+  "in-073": 0.7839019298553467,
+  "in-074": 0.7902432084083557,
+  "in-075": 0.8310858011245728,
+  "in-076": 0.8733830451965332,
+  "in-077": 0.7898200750350952,
+  "in-078": 0.7493149638175964,
+  "in-079": 0.7981265187263489,
+  "in-080": 0.8330923914909363,
+  "in-081": 0.8000727891921997,
+  "in-082": 0.8748729228973389,
+  "in-083": 0.8061305284500122,
+  "in-084": 0.8250255584716797,
+  "in-085": 0.8430407047271729,
+  "in-086": 0.8632928133010864,
+  "in-087": 0.8396718502044678,
+  "in-088": 0.8822832703590393,
+  "in-089": 0.8208670616149902,
+  "in-090": 0.8462564945220947,
+  "in-091": 0.8857933282852173,
+  "in-092": 0.8399801254272461,
+  "in-093": 0.8740280270576477,
+  "in-094": 0.7306898236274719,
+  "in-095": 0.8133573532104492,
+  "in-096": 0.8753039240837097,
+  "in-097": 0.8384615182876587,
+  "in-098": 0.840959906578064,
+  "in-099": 0.8209962248802185,
+  "in-100": 0.7143440842628479,
+  "in-101": 0.859732985496521,
+  "in-102": 0.8431758880615234,
+  "in-103": 0.7976059913635254,
+  "in-104": 0.8269733190536499,
+  "in-105": 0.8906295299530029,
+  "in-106": 0.8212969899177551,
+  "in-107": 0.8837246894836426,
+  "in-108": 0.8286195993423462,
+  "in-109": 0.8294373154640198,
+  "in-110": 0.8742763996124268,
+  "in-111": 0.8220484256744385,
+  "in-112": 0.7515888810157776,
+  "in-113": 0.8678077459335327,
+  "in-114": 0.8109828233718872,
+  "in-115": 0.8715347051620483,
+  "in-116": 0.8541797399520874,
+  "in-117": 0.7565209865570068,
+  "in-118": 0.8407180905342102,
+  "in-119": 0.8267432451248169,
+  "in-120": 0.8025004863739014,
+  "out-001": 0.5713782906532288,
+  "out-002": 0.5125171542167664,
+  "out-003": 0.5874490141868591,
+  "out-004": 0.48099249601364136,
+  "out-005": 0.4771046042442322,
+  "out-006": 0.5476301312446594,
+  "out-007": 0.4967835545539856,
+  "out-008": 0.5658996105194092,
+  "out-009": 0.6098167896270752,
+  "out-010": 0.5058408379554749,
+  "out-011": 0.6315408945083618,
+  "out-012": 0.6576117873191833,
+  "out-013": 0.6411484479904175,
+  "out-014": 0.5428213477134705,
+  "out-015": 0.7603386640548706,
+  "out-016": 0.7073259353637695,
+  "out-017": 0.6725200414657593,
+  "out-018": 0.63707435131073,
+  "out-019": 0.6759541630744934,
+  "out-020": 0.667807936668396,
+  "out-021": 0.6626349687576294,
+  "out-022": 0.731701135635376,
+  "out-023": 0.5593273639678955,
+  "out-024": 0.645950436592102,
+  "out-025": 0.5151913166046143,
+  "out-026": 0.5790793299674988,
+  "out-027": 0.6277190446853638,
+  "out-028": 0.609088122844696,
+  "out-029": 0.6069788336753845,
+  "out-030": 0.6089651584625244
+ }
+}

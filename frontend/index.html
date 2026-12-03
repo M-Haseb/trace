@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Trace · Health answers you can check</title>
+  <meta name="description" content="Ask a general health question. Every statement in the answer links to the MedlinePlus passage it came from.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#F2F0EA" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#111213" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23111213'/%3E%3Cpath d='M9 8v14h14' fill='none' stroke='%23E8A23A' stroke-width='2.5'/%3E%3Ccircle cx='9' cy='8' r='2.75' fill='%23E7E5DF'/%3E%3Crect x='20' y='19' width='6' height='6' fill='%23E8A23A'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    /* Apply a saved theme before first paint to avoid a flash. */
+    try { var t = localStorage.getItem("trace-theme"); if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t); } catch (e) {}
+  </script>
+</head>
+<body>
+  <!-- Icon sprite: simple stroke icons drawn for this project. -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="i-arrow" viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/></symbol>
+    <symbol id="i-external" viewBox="0 0 16 16"><path d="M6 3.5H3.5v9h9V10M9 3.5h3.5V7M12.5 3.5 7 9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 16 16"><path d="M8 3v10M3 8h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/></symbol>
+    <symbol id="i-retry" viewBox="0 0 16 16"><path d="M12.5 8A4.5 4.5 0 1 1 11 4.6M11.5 2v3h-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 16 16"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/></symbol>
+    <symbol id="i-theme" viewBox="0 0 16 16"><circle cx="8" cy="8" r="5.25" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 2.75a5.25 5.25 0 0 1 0 10.5z" fill="currentColor"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 16 16"><path d="M5.5 2.5h-2a1 1 0 0 0-1 1C2.5 9 7 13.5 12.5 13.5a1 1 0 0 0 1-1v-2l-3-1-1.25 1.5a7 7 0 0 1-3.75-3.75L7 6 5.5 2.5z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
+  </svg>
+
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="bar">
+    <div class="wrap bar-inner">
+      <a class="brand" href="#/" aria-label="Trace home">
+        <svg class="brand-mark" viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+          <path d="M5 4.5v10h10" fill="none" style="stroke: var(--accent-line)" stroke-width="1.5"/>
+          <circle cx="5" cy="4.5" r="2.25" fill="currentColor"/>
+          <rect x="12.5" y="12" width="5" height="5" style="fill: var(--accent-line)"/>
+        </svg>
+        <span class="brand-name" data-app-name>Trace</span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="#/" data-nav="ask">Ask</a>
+        <a href="#/evaluation" data-nav="evaluation">Evaluation</a>
+        <a href="#/method" data-nav="method">Method</a>
+      </nav>
+      <button class="icon-btn theme-btn" type="button" id="theme-btn" aria-label="Switch to dark theme">
+        <svg aria-hidden="true" focusable="false"><use href="#i-theme"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+
+    <!-- ============ Home ============ -->
+    <section class="view" id="view-home" data-view="home" aria-labelledby="home-title">
+      <div class="wrap home">
+        <div class="home-intro">
+          <p class="eyebrow">General health questions · MedlinePlus sources</p>
+          <h1 id="home-title" class="display" tabindex="-1">Health answers you can trace back to the source.</h1>
+          <p class="lede">Ask a general health question. Each statement in the answer is linked to the MedlinePlus passage it came from, so you can check it yourself.</p>
+
+          <form class="ask-form" id="home-form" novalidate>
+            <label class="sr-only" for="home-q">Your health question</label>
+            <div class="field">
+              <textarea id="home-q" name="question" rows="1" autocomplete="off" spellcheck="true"
+                placeholder="Ask about a condition, symptom or treatment"
+                aria-describedby="home-q-error home-q-hint"></textarea>
+              <button class="btn btn-primary btn-ask" type="submit">
+                <span>Ask</span><svg aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg>
+              </button>
+            </div>
+            <div class="field-foot">
+              <span class="hint" id="home-q-hint">Enter to ask · Shift + Enter for a new line</span>
+              <span class="count"></span>
+            </div>
+            <p class="field-error" id="home-q-error"></p>
+          </form>
+
+          <p class="server-note" id="server-note" hidden></p>
+
+          <div class="examples">
+            <p class="label">Try one of these</p>
+            <ol class="example-list">
+              <li><button class="example" type="button" data-question="What causes acne?"><span class="example-n">01</span><span class="example-q">What causes acne?</span><svg aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></button></li>
+              <li><button class="example" type="button" data-question="How is high blood pressure treated?"><span class="example-n">02</span><span class="example-q">How is high blood pressure treated?</span><svg aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></button></li>
+              <li><button class="example" type="button" data-question="What are the early signs of type 2 diabetes?"><span class="example-n">03</span><span class="example-q">What are the early signs of type 2 diabetes?</span><svg aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></button></li>
+            </ol>
+          </div>
+        </div>
+
+        <aside class="specimen" aria-labelledby="specimen-label">
+          <div class="specimen-head">
+            <p class="label" id="specimen-label">How an answer is traced</p>
+            <p class="specimen-tag">Example · excerpts from MedlinePlus</p>
+          </div>
+          <div id="specimen"></div>
+          <p class="specimen-caption">Select a number to follow a statement to the passage behind it.</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============ Answer / conversation ============ -->
+    <section class="view" id="view-ask" data-view="ask" aria-labelledby="ask-title" hidden>
+      <div class="wrap narrow">
+        <div class="thread-head">
+          <h1 id="ask-title" class="thread-title" tabindex="-1">Conversation</h1>
+          <button class="btn btn-quiet" type="button" id="new-question">
+            <svg aria-hidden="true" focusable="false"><use href="#i-plus"/></svg><span>New question</span>
+          </button>
+        </div>
+        <ol class="thread" id="thread"></ol>
+
+        <form class="ask-form follow-form" id="follow-form" novalidate>
+          <label class="label" for="follow-q">Ask a follow-up</label>
+          <div class="field">
+            <textarea id="follow-q" name="question" rows="1" autocomplete="off" spellcheck="true"
+              placeholder="How is it treated?"
+              aria-describedby="follow-q-error follow-q-hint"></textarea>
+            <button class="btn btn-primary btn-ask" type="submit">
+              <span>Ask</span><svg aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg>
+            </button>
+          </div>
+          <div class="field-foot">
+            <span class="hint" id="follow-q-hint">Follow-ups use the questions above as context</span>
+            <span class="count"></span>
+          </div>
+          <p class="field-error" id="follow-q-error"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- ============ Evaluation ============ -->
+    <section class="view" id="view-evaluation" data-view="evaluation" aria-labelledby="eval-title" hidden>
+      <div class="wrap mid">
+        <header class="page-head">
+          <p class="eyebrow">Evaluation</p>
+          <h1 id="eval-title" class="page-title" tabindex="-1">Does it find the right passage, and does it stick to it?</h1>
+          <p class="lede">Three ways of searching MedlinePlus are compared on the same questions. The answers are then checked against the passages they cite by a second language model.</p>
+          <p class="sample-flag" id="eval-flag" hidden><span class="sample-dot" aria-hidden="true"></span>Sample data. These are placeholder numbers until real results replace them.</p>
+        </header>
+
+        <section class="eval-block" aria-labelledby="ret-title">
+          <div class="eval-head">
+            <div>
+              <h2 id="ret-title" class="section-title">Retrieval hit rate</h2>
+              <p class="section-note">Share of questions where the correct MedlinePlus page is among the top passages returned.</p>
+            </div>
+            <fieldset class="seg-control" id="k-control">
+              <legend class="sr-only">Number of passages returned</legend>
+            </fieldset>
+          </div>
+          <div class="hit-chart" id="hit-chart"></div>
+          <details class="table-view">
+            <summary>View as table</summary>
+            <div class="table-scroll"><table id="hit-table"></table></div>
+          </details>
+        </section>
+
+        <div class="eval-pair">
+          <section class="eval-block" aria-labelledby="sup-title">
+            <h2 id="sup-title" class="section-title">Answers backed by their sources</h2>
+            <p class="section-note">Each answer is checked statement by statement against the passages it cites.</p>
+            <div id="support-chart"></div>
+          </section>
+
+          <section class="eval-block" aria-labelledby="judge-title">
+            <h2 id="judge-title" class="section-title">Automated judge vs. human labels</h2>
+            <p class="section-note">The same answers, labeled supported or unsupported by a language-model judge and by a person.</p>
+            <div id="judge-chart"></div>
+          </section>
+        </div>
+
+        <section class="eval-block eval-set" aria-labelledby="set-title">
+          <h2 id="set-title" class="section-title">Test set</h2>
+          <dl class="facts" id="eval-facts"></dl>
+        </section>
+      </div>
+    </section>
+
+    <!-- ============ Method ============ -->
+    <section class="view" id="view-method" data-view="method" aria-labelledby="method-title" hidden>
+      <div class="wrap">
+        <header class="page-head method-head">
+          <p class="eyebrow">Method</p>
+          <h1 id="method-title" class="page-title" tabindex="-1">From MedlinePlus pages to an answer you can check</h1>
+          <p class="lede">The pages are prepared once. Each question then follows the same path: find the closest passages, write a short answer from them, and keep a link from every statement back to its passage.</p>
+        </header>
+
+        <figure class="pipe" id="pipe">
+          <div class="pipe-phases" aria-hidden="true">
+            <span class="phase phase-a">Prepared once</span>
+            <span class="phase phase-b">For every question</span>
+          </div>
+          <ol class="pipe-nodes">
+            <li class="node" style="--i:0">
+              <span class="node-phase">Prepared once</span>
+              <span class="node-n">01</span>
+              <span class="node-name">MedlinePlus XML</span>
+              <code class="node-tech">health topic pages</code>
+              <span class="node-what">The public MedlinePlus health topic pages, downloaded as one XML file.</span>
+            </li>
+            <li class="node" style="--i:1">
+              <span class="node-n">02</span>
+              <span class="node-name">Chunking</span>
+              <code class="node-tech">passage + title + url</code>
+              <span class="node-what">Each page is split into short passages that keep their page title and link.</span>
+            </li>
+            <li class="node" style="--i:2">
+              <span class="node-n">03</span>
+              <span class="node-name">Embeddings</span>
+              <code class="node-tech">bge-small-en-v1.5</code>
+              <span class="node-what">Each passage is turned into a list of numbers that captures its meaning.</span>
+            </li>
+            <li class="node node-entry" style="--i:3">
+              <span class="node-phase">For every question</span>
+              <span class="node-n">04</span>
+              <span class="node-name">Hybrid search</span>
+              <code class="node-tech">BM25 + FAISS</code>
+              <span class="node-what">Passages are ranked twice, by shared words and by closeness in meaning, and the two rankings are merged.</span>
+            </li>
+            <li class="node node-live" style="--i:4">
+              <span class="node-n">05</span>
+              <span class="node-name">Language model</span>
+              <code class="node-tech">openai/gpt-oss-20b on Groq</code>
+              <span class="node-what">Writes a short answer using only those passages, and names the passage behind each statement.</span>
+            </li>
+            <li class="node node-live node-end" style="--i:5">
+              <span class="node-n">06</span>
+              <span class="node-name">Answer with citations</span>
+              <code class="node-tech">segments + sources</code>
+              <span class="node-what">Each statement carries numbered sources you can open and read in full.</span>
+            </li>
+          </ol>
+          <figcaption class="pipe-caption">If no passage is close enough, step 05 is skipped and the answer says the sources don't cover the question. Questions that mention signs of an emergency get a message to seek help instead of an answer.</figcaption>
+        </figure>
+
+        <div class="method-cols">
+          <section aria-labelledby="plain-title">
+            <h2 id="plain-title" class="section-title">In plain words</h2>
+            <ol class="plain-steps">
+              <li><strong>It only reads MedlinePlus.</strong> The answers come from health topic pages written by the U.S. National Library of Medicine, not from the open web or the model's memory.</li>
+              <li><strong>It looks before it writes.</strong> Your question is matched to passages by wording and by meaning, and only the best matches are given to the language model.</li>
+              <li><strong>Every statement points back.</strong> The model has to say which passage supports each statement. Select a number to read that passage and see the exact words it relies on.</li>
+              <li><strong>It says when it doesn't know.</strong> If the passages don't answer the question, you get a short note instead of a guess.</li>
+            </ol>
+          </section>
+
+          <section aria-labelledby="limits-title">
+            <h2 id="limits-title" class="section-title">Known limitations</h2>
+            <ul class="limits">
+              <li>It knows only English MedlinePlus health topic pages, as of the last download. Newer guidance won't appear until the data is refreshed.</li>
+              <li>Search can miss the best passage. The answer may then be thinner than the page itself, or say the question isn't covered when it partly is.</li>
+              <li>The language model can still misread a passage. Citations are there so you can check each statement against the original text.</li>
+              <li>It doesn't know your age, history or medicines, so it can't say what's right for you.</li>
+              <li>Emergency detection looks for warning signs in the wording of a question. It can miss an emergency, so never rely on it.</li>
+              <li>The free server sleeps when idle. The first question after a quiet spell can take about a minute.</li>
+            </ul>
+          </section>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-inner">
+      <p class="disclaimer">
+        <svg class="foot-mark" viewBox="0 0 12 12" aria-hidden="true" focusable="false"><rect x="3" y="3" width="6" height="6" style="fill: var(--accent-line)"/></svg>
+        General health information from MedlinePlus.gov. Not medical advice: for questions about your own health, talk to a health care provider.
+        <span class="disclaimer-sub"><span data-app-name>Trace</span> is an independent project and isn't affiliated with MedlinePlus, the National Library of Medicine or NIH.</span>
+      </p>
+      <div class="foot-meta" id="foot-meta">
+        <div class="demo" id="demo-controls" hidden>
+          <span class="demo-badge">Demo mode · sample answers</span>
+          <label class="demo-label" for="state-select">Preview a state</label>
+          <select id="state-select"></select>
+        </div>
+        <span class="foot-links" id="foot-links"></span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="sr-only" id="announcer" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="config.js"></script>
+  <script src="mock.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

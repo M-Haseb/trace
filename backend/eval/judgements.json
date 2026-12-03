@@ -1,0 +1,1802 @@
+{
+ "in-001": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "Sweat can smell bad when it mixes with bacteria on your skin.",
+    "label": "supported",
+    "reason": "The passage explicitly states that when sweat mixes with bacteria on your skin, it can cause a smell."
+   }
+  ]
+ },
+ "in-002": {
+  "label": "partial",
+  "statements": [
+   {
+    "text": "Pain or lack of desire during sex can be caused by physical factors such as diabetes, heart disease, nerve disorders, hormone problems, or certain drugs.",
+    "label": "supported",
+    "reason": "The passage explicitly lists diabetes, heart disease, nerve disorders, hormone problems, and drugs as physical causes for sexual problems, which include lack of desire and painful intercourse."
+   },
+   {
+    "text": "Psychological factors such as work‑related stress, anxiety, depression, concerns about marriage or relationship problems, or past sexual trauma can also cause pain or lack of desire during sex.",
+    "label": "partial",
+    "reason": "The passage lists these psychological factors as causes of sexual problems generally, but does not explicitly state that they cause pain or lack of desire specifically."
+   }
+  ]
+ },
+ "in-004": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "Risk factors for prostate cancer include age, family health history, and race.",
+    "label": "supported",
+    "reason": "Passage [1] explicitly lists age, family health history, and race as factors that make a person more likely to develop prostate cancer."
+   },
+   {
+    "text": "African Americans are more likely to develop prostate cancer, get it at a younger age, have more serious disease, and die from it.",
+    "label": "supported",
+    "reason": "The passage explicitly states that African Americans are more likely to get prostate cancer, get it at a younger age, have more serious prostate cancer, and die from prostate cancer."
+   }
+  ]
+ },
+ "in-005": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "Gangrene is caused by a loss of blood supply to a part of the body, which can result from serious injuries, problems with blood circulation such as atherosclerosis and peripheral arterial disease, or diabetes.",
+    "label": "supported",
+    "reason": "The passage explicitly states that gangrene happens when a part of the body loses its blood supply and lists serious injuries, circulation problems (including atherosclerosis and peripheral arterial disease), and diabetes as causes."
+   },
+   {
+    "text": "Treatment for gangrene includes surgery, antibiotics, and oxygen therapy, and in severe cases an amputation may be necessary.",
+    "label": "supported",
+    "reason": "The statement directly mirrors the sentence in passage [1] which lists surgery, antibiotics, oxygen therapy, and potential amputation as treatments for gangrene."
+   }
+  ]
+ },
+ "in-006": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "Sleep apnea can increase the risk of car crashes, work-related accidents, and other medical problems.",
+    "label": "supported",
+    "reason": "The passage explicitly states that people with sleep apnea are at higher risk for car crashes, work-related accidents, and other medical problems."
+   },
+   {
+    "text": "Risk factors for sleep apnea include being overweight, male, having a family history or small airways, and children with enlarged tonsils or adenoids.",
+    "label": "supported",
+    "reason": "The passage explicitly lists being overweight, male, having a family history, small airways, and enlarged tonsils or adenoids in children as risk factors for sleep apnea."
+   },
+   {
+    "text": "Treatment options for sleep apnea include lifestyle changes, mouthpieces, surgery, and breathing devices such as CPAP.",
+    "label": "supported",
+    "reason": "Passage [1] explicitly lists lifestyle changes, mouthpieces, surgery, and breathing devices as treatments for sleep apnea, and Passage [3] identifies CPAP as a breathing machine used for sleep apnea."
+   }
+  ]
+ },
+ "in-007": {
+  "label": "partial",
+  "statements": [
+   {
+    "text": "Lowering your VLDL level can be achieved by lowering your triglyceride level, which can be done by losing weight, changing your diet, and getting exercise.",
+    "label": "supported",
+    "reason": "The passage explicitly states that VLDL can be lowered by lowering triglycerides, and that triglycerides can be lowered by losing weight, changing diet, and getting exercise."
+   },
+   {
+    "text": "Switching to healthy fats and cutting back on sugar and alcohol can help reduce VLDL and triglyceride levels.",
+    "label": "supported",
+    "reason": "The passage explicitly states that switching to healthy fats and cutting back on sugar and alcohol helps lower triglycerides, and since VLDL is linked to triglycerides, this action lowers VLDL as well."
+   },
+   {
+    "text": "Limiting salt to no more than 2,300 milligrams a day and reducing alcohol intake can lower blood pressure and triglyceride levels, thereby helping to reduce VLDL.",
+    "label": "partial",
+    "reason": "The passages support that limiting salt lowers blood pressure and reducing alcohol lowers triglycerides, but they do not mention VLDL or claim that these actions reduce it."
+   },
+   {
+    "text": "Lifestyle changes such as a heart‑healthy diet and exercise are the main treatments for high cholesterol and can also help lower VLDL.",
+    "label": "partial",
+    "reason": "The passages support that lifestyle changes are a main treatment, but they do not mention VLDL or specifically list diet and exercise as the examples of those changes."
+   }
+  ]
+ },
+ "in-008": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "You can reduce your risk of oral cancer by not smoking, limiting alcohol use or not drinking at all, and getting regular dental exams.",
+    "label": "supported",
+    "reason": "The passage explicitly lists not smoking, limiting alcohol use, and getting regular dental exams as steps to help prevent oral cancer."
+   }
+  ]
+ },
+ "in-009": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "Vaccinate children younger than 5 years with the Hib vaccine to prevent Hib disease.",
+    "label": "supported",
+    "reason": "The passage explicitly states that there is a vaccine to prevent Hib disease and that all children younger than 5 years of age should be vaccinated with it."
+   }
+  ]
+ },
+ "in-010": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "People most at risk for getting a C. diff infection are those who are taking antibiotics, are 65 or older, have recently stayed in a hospital or nursing home, have a weakened immune system, or have had a previous infection with C. diff or were exposed to it.",
+    "label": "supported",
+    "reason": "The statement accurately lists the specific risk factors for C. diff infection explicitly provided in Passage [1]."
+   }
+  ]
+ },
+ "in-011": {
+  "label": "partial",
+  "statements": [
+   {
+    "text": "Early esophageal cancer usually does not cause symptoms, but later stages may present with painful or difficult swallowing, weight loss, and a hoarse voice or cough that doesn't go away.",
+    "label": "supported",
+    "reason": "The statement accurately reflects the passage's description that early esophageal cancer is usually asymptomatic while later stages involve symptoms like painful swallowing, weight loss, and persistent hoarseness or cough."
+   },
+   {
+    "text": "Other esophageal disorders can also cause pain in the chest, abdomen, or back, a cough or sore throat that doesn't go away, trouble swallowing or feeling like food is stuck, a hoarse voice or wheezing, heartburn, tasting acid or food in the back of the mouth, regurgitation, and unintended weight loss.",
+    "label": "partial",
+    "reason": "The passage lists these symptoms for esophagus disorders in general, but does not explicitly state that 'other' esophageal disorders (distinct from esophageal cancer) cause them."
+   }
+  ]
+ },
+ "in-012": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "Early loss of egg‑producing cells in the ovaries can be caused by primary ovarian insufficiency, where the ovaries stop functioning before natural menopause, or by aging, which can impair egg production.",
+    "label": "supported",
+    "reason": "The passages explicitly state that primary ovarian insufficiency involves ovaries stopping functioning before menopause and that problems producing eggs may occur with aging."
+   }
+  ]
+ },
+ "in-013": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "Symptoms of a wrist injury or disorder include wrist pain, swelling, a decrease in wrist strength, and sudden numbness or tingling.",
+    "label": "supported",
+    "reason": "The passage explicitly lists wrist pain, swelling, a decrease in wrist strength, and sudden numbness or tingling as possible symptoms of a wrist problem."
+   }
+  ]
+ },
+ "in-015": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "Call 911 right away for life‑threatening emergencies, such as when someone collapses, can't breathe, or is unresponsive.",
+    "label": "supported",
+    "reason": "The statement is a direct quote from Passage [2], which explicitly lists these specific scenarios as reasons to call 911 immediately."
+   }
+  ]
+ },
+ "in-003": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "Passive immunity happens when you receive antibodies to a disease instead of making them through your own immune system, and it only lasts a few weeks or months.",
+    "label": "supported",
+    "reason": "The passage explicitly defines passive immunity as receiving antibodies instead of making them and states that this protection lasts only a few weeks or months."
+   }
+  ]
+ },
+ "in-014": {
+  "label": "partial",
+  "statements": [
+   {
+    "text": "Cartilage damage can be caused by tears and injuries, such as sports injuries, genetic factors, and other disorders like some types of arthritis, and it can lead to joint damage and deformity.",
+    "label": "supported",
+    "reason": "The passage explicitly lists tears, injuries, genetic factors, and other disorders as causes of cartilage problems and states that damaged cartilage can lead to joint damage and deformity."
+   },
+   {
+    "text": "When cartilage becomes rough and wears away, the bones rub against each other, causing pain and limiting movement.",
+    "label": "partial",
+    "reason": "The passages state that worn cartilage causes bones to rub and cause pain, but they do not mention that it limits movement."
+   }
+  ]
+ },
+ "in-016": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "The cause of dependent and obsessive‑compulsive personality disorders is unknown, but genes and childhood experiences such as abuse and trauma likely play a role.",
+    "label": "supported",
+    "reason": "The passage explicitly states that the cause of personality disorders is unknown and that genes and childhood experiences likely play a role, which covers the specific disorders mentioned in the statement."
+   }
+  ]
+ },
+ "in-017": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "Chiropractors offer adjustments (manipulations) to the spine or other parts of the body to correct alignment problems, ease pain, and support the body's natural healing.",
+    "label": "supported",
+    "reason": "The statement accurately reflects the text's description of chiropractic adjustments, their targets (spine or other parts), and their specific goals (correcting alignment, easing pain, and supporting natural healing)."
+   },
+   {
+    "text": "They may also use heat and ice, electrical stimulation, relaxation techniques, rehabilitative and general exercise, counseling about diet, weight loss, and other lifestyle factors, and dietary supplements.",
+    "label": "supported",
+    "reason": "The statement accurately lists the specific treatments mentioned in the passage as additional methods chiropractors may use."
+   }
+  ]
+ },
+ "in-018": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "You should have a disaster plan to protect yourself during an earthquake.",
+    "label": "supported",
+    "reason": "Passage [1] explicitly states that you can take actions to protect yourself during an earthquake and that you should have a disaster plan."
+   },
+   {
+    "text": "Being prepared can help reduce fear, anxiety, and losses during an earthquake.",
+    "label": "supported",
+    "reason": "Passage [1] explicitly states that being prepared can help reduce fear, anxiety, and losses in the context of earthquakes."
+   }
+  ]
+ },
+ "in-019": {
+  "label": "partial",
+  "statements": [
+   {
+    "text": "Stomach flu is caused by viruses such as noroviruses and rotaviruses, which are the most common types of gastroenteritis.",
+    "label": "partial",
+    "reason": "The passage explicitly states that the term 'stomach flu' is not medically correct and is not caused by flu viruses, whereas the statement asserts it is caused by noroviruses and rotaviruses without acknowledging this distinction or the incorrectness of the term."
+   },
+   {
+    "text": "Stomach flu can also be caused by bacteria, parasites, chemicals, reactions to certain medicines and food.",
+    "label": "partial",
+    "reason": "The passages state that gastroenteritis can be caused by bacteria, parasites, chemicals, and reactions to medicines/food, but they explicitly clarify that the term 'stomach flu' is not medically correct and refers specifically to viral gastroenteritis, not the broader category of gastroenteritis."
+   },
+   {
+    "text": "Preventing stomach flu involves proper hand washing, cleaning surfaces that may be infected with germs, and safe food preparation.",
+    "label": "partial",
+    "reason": "The passage states that these measures 'may help prevent some of the infections,' whereas the statement asserts that preventing the condition 'involves' these specific actions, which is a stronger claim than the source supports."
+   },
+   {
+    "text": "Vaccines for infants protect against rotavirus infections, a common cause of stomach flu.",
+    "label": "partial",
+    "reason": "The passage confirms vaccines protect against rotavirus but does not state that rotavirus is a 'common cause of stomach flu'."
+   }
+  ]
+ },
+ "in-020": {
+  "label": "partial",
+  "statements": [
+   {
+    "text": "Muscle stiffness and awkward movements in cerebral palsy are caused by increased muscle tone, which results from brain damage that affects motor control.",
+    "label": "partial",
+    "reason": "The passages state that spastic CP causes increased muscle tone, stiffness, and awkward movements, and that CP involves permanent brain damage, but they do not explicitly state that the increased muscle tone is the direct cause of the stiffness and awkward movements, nor do they specify that the brain damage specifically affects 'motor control' as the mechanism for these symptoms."
+   }
+  ]
+ },
+ "in-021": {
+  "label": "partial",
+  "statements": [
+   {
+    "text": "Runny nose can be caused by rhinitis, which is inflammation of the nose and sinuses sometimes caused by allergies.",
+    "label": "supported",
+    "reason": "The passage explicitly defines rhinitis as inflammation of the nose and sinuses sometimes caused by allergies and states that its main symptom is a runny nose, which directly supports the statement."
+   },
+   {
+    "text": "Difficulty breathing can result from a deviated septum, nasal polyps, or a nasal fracture, all of which can obstruct airflow.",
+    "label": "partial",
+    "reason": "The passages list deviated septum, nasal polyps, and nasal fractures as nose problems, but only explicitly link the common cold to difficulty breathing, without stating that the other conditions obstruct airflow or cause breathing difficulties."
+   },
+   {
+    "text": "People with asthma or other respiratory conditions may experience trouble breathing or fast breathing even without a cold.",
+    "label": "unsupported",
+    "reason": "The passages only discuss symptoms in the context of having a cold or developing complications from it, and do not mention that people with asthma or respiratory conditions experience these symptoms without a cold."
+   }
+  ]
+ },
+ "in-023": {
+  "label": "partial",
+  "statements": [
+   {
+    "text": "People lose control of their bowel movements when constipation, diarrhea, damage to muscles or nerves of the anus and rectum, or pelvic floor disorders occur.",
+    "label": "partial",
+    "reason": "The passage lists these conditions as causes of bowel incontinence, but does not state that people lose control specifically when these conditions occur, implying a direct and exclusive causal mechanism not fully supported by the text."
+   }
+  ]
+ },
+ "in-024": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "Symptoms of a dislocated joint include swelling, severe pain, and the joint appearing visibly out of place, often making movement difficult.",
+    "label": "supported",
+    "reason": "Passage [1] explicitly states that dislocated joints are often swollen, very painful, visibly out of place, and that you may not be able to move them, which directly supports all claims in the statement."
+   },
+   {
+    "text": "Other signs can be numbness or weakness in the affected limb, trouble moving the arm, and muscle spasms.",
+    "label": "supported",
+    "reason": "The passage explicitly lists numbness, weakness, trouble moving the arm, and muscle spasms as symptoms of a dislocated shoulder."
+   }
+  ]
+ },
+ "in-025": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "Report symptoms such as vaginal bleeding or a severe or long‑lasting headache to your provider, as these can be signs of a problem during pregnancy.",
+    "label": "supported",
+    "reason": "The passage explicitly identifies vaginal bleeding and severe or long-lasting headaches as signs of a problem and advises calling the provider to report symptoms."
+   }
+  ]
+ },
+ "in-026": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "Signs that may indicate emphysema include frequent coughing or wheezing, a cough that produces a lot of mucus, and shortness of breath, especially with physical activity.",
+    "label": "supported",
+    "reason": "The passages explicitly list frequent coughing or wheezing, a cough that produces a lot of mucus, and shortness of breath with physical activity as symptoms of emphysema."
+   },
+   {
+    "text": "Other possible signs are a whistling or squeaky sound when you breathe, tightness in your chest, and in severe cases, weight loss, weakness in your lower muscles, and swelling in your ankles, feet, or legs.",
+    "label": "supported",
+    "reason": "The statement accurately lists the specific symptoms and severe case complications for emphysema exactly as described in the provided passage."
+   }
+  ]
+ },
+ "in-027": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "Climate change can lead to more heat‑related illness and deaths, increased allergies, asthma, and breathing problems, and the spread of disease‑carrying insects to new areas.",
+    "label": "supported",
+    "reason": "The passage explicitly lists heat-related illness and deaths, increased allergies/asthma/breathing problems, and the spread of disease-carrying insects to previously too-cold areas as consequences of climate change."
+   },
+   {
+    "text": "It can cause more floods and rising sea levels, leading to contamination of food and water, and more extreme weather events such as hurricanes and wildfires, which can cause death, injuries, stress, and mental health problems.",
+    "label": "supported",
+    "reason": "The statement accurately reflects the specific health and environmental impacts of climate change listed in the passage, including floods, sea level rise, contamination, extreme weather, and resulting health issues."
+   }
+  ]
+ },
+ "in-028": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "Involuntary movements or tremors can be caused by genetics, infections, medicines, damage to the brain, spinal cord, or peripheral nerves, metabolic disorders, stroke and vascular diseases, or toxins.",
+    "label": "supported",
+    "reason": "The passage explicitly lists genetics, infections, medicines, damage to the brain/spinal cord/peripheral nerves, metabolic disorders, stroke/vascular diseases, and toxins as causes of movement disorders, which include tremor and involuntary movements."
+   }
+  ]
+ },
+ "in-029": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "%DV tells you what percentage of the daily recommendation you get from one serving of a food.",
+    "label": "supported",
+    "reason": "The statement is a direct quote from the second sentence of passage [1]."
+   },
+   {
+    "text": "A %DV of 5% or less is considered low, while 20% or more is considered high.",
+    "label": "supported",
+    "reason": "The passage explicitly states that 5% or less is low and 20% or more is high."
+   }
+  ]
+ },
+ "in-030": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "Common bladder problems include cystitis, urinary incontinence, overactive bladder, interstitial cystitis, and bladder cancer.",
+    "label": "supported",
+    "reason": "Passage [1] explicitly lists cystitis, urinary incontinence, overactive bladder, interstitial cystitis, and bladder cancer as common conditions that affect the bladder."
+   },
+   {
+    "text": "Doctors diagnose bladder diseases using urine tests, x-rays, and a cystoscope to examine the bladder wall.",
+    "label": "supported",
+    "reason": "The passage explicitly states that doctors diagnose bladder diseases using urine tests, x-rays, and a cystoscope to examine the bladder wall."
+   },
+   {
+    "text": "Urinary incontinence is diagnosed with a medical history, a bladder diary, and a physical exam that may include a rectal or pelvic exam.",
+    "label": "supported",
+    "reason": "The passage explicitly lists medical history, bladder diary, and physical exam (including rectal and pelvic exams) as tools used to diagnose urinary incontinence."
+   }
+  ]
+ },
+ "in-031": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "Common symptoms of sexually transmitted infections include unusual discharge from the penis or vagina, sores or warts on the genital area, painful or frequent urination, itching and redness in the genital area, blisters or sores in or around the mouth, and abnormal vaginal odor.",
+    "label": "supported",
+    "reason": "The statement accurately lists the specific symptoms of STIs explicitly enumerated in the passage."
+   },
+   {
+    "text": "Other symptoms that may occur are anal itching, soreness, or bleeding, abdominal pain, and fever.",
+    "label": "supported",
+    "reason": "The passage explicitly lists anal itching, soreness, or bleeding, abdominal pain, and fever as symptoms associated with sexually transmitted infections."
+   }
+  ]
+ },
+ "in-032": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "The symptoms of Fragile X syndrome are caused by a problem with a specific gene that leads to little or no production of a protein needed for brain development.",
+    "label": "supported",
+    "reason": "The passage explicitly states that a gene problem causes the disease by resulting in little or no production of a protein needed for brain development, which in turn causes the symptoms."
+   }
+  ]
+ },
+ "in-033": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "Pink eye can be caused by bacterial or viral infection, allergies, or substances that irritate the eye, including contact lens products, eye drops, or eye ointments.",
+    "label": "supported",
+    "reason": "The passage explicitly lists bacterial or viral infection, allergies, and substances that cause irritation (including contact lens products, eye drops, or eye ointments) as causes of pink eye."
+   },
+   {
+    "text": "Infectious pink eye spreads easily from one person to another.",
+    "label": "supported",
+    "reason": "The passage explicitly states that 'Infectious pink eye can easily spread from one person to another,' which directly matches the statement."
+   }
+  ]
+ },
+ "in-034": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "Symptoms of systemic scleroderma include thick, tight skin on the fingers, fatigue, Raynaud's phenomenon, joint pain and stiffness, trouble swallowing, heartburn, shortness of breath, and damage to internal organs such as the digestive system, kidneys, and heart.",
+    "label": "supported",
+    "reason": "Passage [1] explicitly lists all the symptoms mentioned in the statement, including thick skin, fatigue, Raynaud's phenomenon, joint issues, digestive/respiratory symptoms, and organ damage, as symptoms of systemic scleroderma."
+   }
+  ]
+ },
+ "in-035": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "Problems with the cornea include refractive errors, allergies, infections, injuries, and dystrophies.",
+    "label": "supported",
+    "reason": "The passage explicitly lists refractive errors, allergies, infections, injuries, and dystrophies as problems with the cornea."
+   }
+  ]
+ },
+ "in-036": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "Conflicts in families can arise from illness, disability, addiction, job loss, school problems, and marital issues.",
+    "label": "supported",
+    "reason": "The passage explicitly lists illness, disability, addiction, job loss, school problems, and marital issues as things that can lead to conflict in families."
+   }
+  ]
+ },
+ "in-037": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "A painful red bump on the eyelid is caused by a stye (hordeolum), a bacterial infection of an oil gland.",
+    "label": "supported",
+    "reason": "The passage explicitly defines a stye (hordeolum) as a small, red, painful bump caused by a bacterial infection in an oil gland, which matches the statement exactly."
+   }
+  ]
+ },
+ "in-038": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "Symptoms of chronic myeloid leukemia may include feeling very tired, weight loss for no known reason, drenching night sweats, fever, and pain or a feeling of fullness below the ribs on the left side.",
+    "label": "supported",
+    "reason": "The statement lists the exact symptoms of chronic myeloid leukemia provided in Passage [1]."
+   }
+  ]
+ },
+ "in-039": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "A biopsy is a procedure that removes cells or tissue from your body so a pathologist can examine them under a microscope for damage or disease.",
+    "label": "supported",
+    "reason": "The statement accurately paraphrases the first two sentences of the passage, which define a biopsy as removing cells/tissue for a pathologist to examine under a microscope for damage or disease."
+   },
+   {
+    "text": "Biopsies are used to confirm cancer because they are the only test that can definitively show whether a suspicious area contains cancer cells.",
+    "label": "supported",
+    "reason": "Passage [1] explicitly states that in most cases, a biopsy is the only test that can tell for sure if a suspicious area is cancer, and Passage [2] confirms that a biopsy is the only way to diagnose prostate cancer."
+   }
+  ]
+ },
+ "in-040": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "Services that can help you care for a loved one with Alzheimer's include home care services, adult day care services, and respite services, which provide short‑term care.",
+    "label": "supported",
+    "reason": "Passage [1] explicitly lists home care services, adult day care services, and respite services (defined as providing short-term care) as available services for caregivers of people with Alzheimer's."
+   },
+   {
+    "text": "Federal and state government programs can provide financial support and services, and assisted living facilities or nursing homes may have special memory care units for people with AD.",
+    "label": "supported",
+    "reason": "The passage explicitly lists federal and state government programs providing financial support and services, and states that some nursing homes have special memory care units, which aligns with the statement's claims."
+   },
+   {
+    "text": "You might consider hiring a geriatric care manager, a specially trained professional who can help you find the right services for your needs.",
+    "label": "supported",
+    "reason": "The statement is a direct paraphrase of the final two sentences of passage [1], which explicitly mention hiring a geriatric care manager and describe them as specially trained professionals who help find the right services."
+   }
+  ]
+ },
+ "in-041": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "The main risk factors for metabolic syndrome include abdominal obesity, an inactive lifestyle, and insulin resistance.",
+    "label": "supported",
+    "reason": "Passage [1] explicitly lists abdominal obesity, an inactive lifestyle, and insulin resistance as the most important risk factors for metabolic syndrome."
+   },
+   {
+    "text": "Other groups at increased risk are Mexican Americans, White and Black people, people with diabetes, those with a family history of diabetes, women with PCOS, and people taking medicines that cause weight gain or changes in blood pressure, blood cholesterol, and blood sugar levels.",
+    "label": "supported",
+    "reason": "The statement accurately lists all the specific groups identified in the passage as having an increased risk of metabolic syndrome."
+   }
+  ]
+ },
+ "in-042": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "Wash the bite area well with soap and water, apply an ice pack or a wet compress, and take over‑the‑counter pain medicine if needed.",
+    "label": "supported",
+    "reason": "The statement accurately lists the specific treatment steps for a spider bite provided in the passage."
+   },
+   {
+    "text": "Consider using antihistamines for severe swelling and seek medical treatment for small children and adults with severe symptoms.",
+    "label": "supported",
+    "reason": "The statement directly combines two specific recommendations found in the final sentences of the passage regarding treatment for spider bites."
+   }
+  ]
+ },
+ "in-043": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "Postpartum depression is a serious mood disorder that can begin anytime within the first year after childbirth and is more severe and lasts longer than the baby blues.",
+    "label": "supported",
+    "reason": "The passages explicitly state that postpartum depression is a serious mood disorder beginning within the first year and that its symptoms are more intense and last longer than the baby blues."
+   },
+   {
+    "text": "The baby blues are common mood swings, crying spells, or anxiety that usually go away within a few days to a week after giving birth.",
+    "label": "supported",
+    "reason": "Passage [1] explicitly states that mood swings, crying spells, or anxiety are common during the postpartum period, are called the baby blues, and usually go away within a few days to a week."
+   }
+  ]
+ },
+ "in-044": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "A bioterrorism attack is the deliberate release of viruses, bacteria, or other germs to cause illness or death.",
+    "label": "supported",
+    "reason": "The statement is a verbatim quote of the first sentence in passage [1]."
+   },
+   {
+    "text": "Biodefense protects people against bioterrorism by using medical measures such as medicines and vaccinations, and by conducting medical research and preparations to defend against attacks.",
+    "label": "supported",
+    "reason": "The statement accurately paraphrases the final sentences of the passage, which define biodefense as using medical measures (medicines, vaccinations) and research/preparations to protect against bioterrorism."
+   }
+  ]
+ },
+ "in-045": {
+  "label": "partial",
+  "statements": [
+   {
+    "text": "To protect yourself from date rape drugs, never leave your drink unattended and do not accept drinks from other people.",
+    "label": "supported",
+    "reason": "Passage [1] explicitly lists 'Never leave your drink unattended' and 'Don't accept drinks from other people' as steps to protect oneself from date rape drugs."
+   },
+   {
+    "text": "If you are drinking from a can or bottle, open it yourself and keep control of your drink.",
+    "label": "supported",
+    "reason": "The statement combines the advice to open your own drink from a can or bottle found in Passage [1] with the advice to keep control of your drink found in Passage [2]."
+   },
+   {
+    "text": "Look out for your friends and ask them to look out for you, and stay with a group when going to parties.",
+    "label": "partial",
+    "reason": "While the passages support looking out for friends and going to parties with friends, they do not explicitly state to 'stay with a group' as a specific instruction."
+   },
+   {
+    "text": "If a friend seems drunk or drugged, get them to a safe place and have a plan for how you’ll get home.",
+    "label": "supported",
+    "reason": "The passage explicitly advises getting a drunk or drugged friend to a safe place and having a plan for how you will get home."
+   }
+  ]
+ },
+ "in-046": {
+  "label": "partial",
+  "statements": [
+   {
+    "text": "Pain or difficulty urinating can be caused by urethral problems such as urethral stricture or urethritis.",
+    "label": "supported",
+    "reason": "The passage explicitly lists urethral stricture and urethritis as urethral problems and states that urethral problems may cause pain or difficulty passing urine."
+   },
+   {
+    "text": "Chlamydia infection can cause a burning sensation when urinating and discharge, leading to pain or difficulty urinating.",
+    "label": "partial",
+    "reason": "The passages confirm that chlamydia causes a burning sensation when urinating and discharge, but they do not state that it leads to 'difficulty urinating'."
+   },
+   {
+    "text": "Pelvic pain from infections or urinary tract issues can also result in pain or difficulty urinating.",
+    "label": "partial",
+    "reason": "The passages confirm that pelvic pain can be caused by infections or urinary tract problems, but they do not state that these conditions result in pain or difficulty urinating."
+   }
+  ]
+ },
+ "in-047": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "Chronic pain can be caused by an injury, infection, arthritis, cancer, or an ongoing condition, and sometimes there is no clear cause.",
+    "label": "supported",
+    "reason": "Passage [1] explicitly lists injury, infection, arthritis, cancer, and ongoing causes as potential sources of chronic pain and notes that in some cases there is no clear cause."
+   },
+   {
+    "text": "Chronic pain can affect all aspects of daily life, including mood and relationships.",
+    "label": "supported",
+    "reason": "Both Passage [1] and Passage [2] explicitly state that chronic pain can affect all aspects of daily life, including mood and relationships."
+   }
+  ]
+ },
+ "in-048": {
+  "label": "partial",
+  "statements": [
+   {
+    "text": "A thyroid antibodies test can detect autoimmune thyroid disorders.",
+    "label": "partial",
+    "reason": "The passage states the test 'may help diagnose' the disorders, which is weaker than the statement's claim that it 'can detect' them, implying a definitive capability not explicitly guaranteed by the source."
+   },
+   {
+    "text": "Blood tests such as TSH, T3, and T4 are used to assess thyroid function but are not specific for autoimmune disease.",
+    "label": "partial",
+    "reason": "The passages confirm that TSH, T3, and T4 are blood tests used to check thyroid function, but they do not mention autoimmune disease or state that these tests are not specific for it."
+   }
+  ]
+ },
+ "in-049": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "A sore throat can be caused by allergies, mononucleosis, smoking, strep throat, and tonsillitis.",
+    "label": "supported",
+    "reason": "Passage [1] explicitly lists allergies, mononucleosis, smoking, strep throat, and tonsillitis as causes of a sore throat."
+   }
+  ]
+ },
+ "in-050": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "A pancreas transplant can allow people with severe type 1 diabetes to give up insulin shots.",
+    "label": "supported",
+    "reason": "The passage explicitly states that a pancreas transplant is mostly done for people with severe type 1 diabetes and that it can allow them to give up insulin shots."
+   },
+   {
+    "text": "Islet cell transplantation may reduce or eliminate the need for daily insulin shots.",
+    "label": "supported",
+    "reason": "The passage explicitly states that islet cell transplantation 'could reduce or eliminate the need for daily insulin shots,' which directly supports the statement."
+   }
+  ]
+ },
+ "in-051": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "Lifestyle changes that help prevent blood clots include regular physical activity, not smoking, staying at a healthy weight, and moving around frequently when sitting for long periods.",
+    "label": "supported",
+    "reason": "Passage [2] explicitly lists regular physical activity, not smoking, staying at a healthy weight, and getting up/moving around when sitting for long periods as ways to help prevent blood clots."
+   },
+   {
+    "text": "After surgery, illness, or injury, moving around as soon as possible and wearing compression stockings can reduce the risk of blood clots.",
+    "label": "supported",
+    "reason": "Passage [2] explicitly lists moving around after surgery, illness, or injury and wearing compression stockings as methods to help prevent blood clots."
+   }
+  ]
+ },
+ "in-053": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "Good sources of vitamin E include vegetable oils, margarine, nuts and seeds, leafy greens, and foods like cereals that have vitamin E added.",
+    "label": "supported",
+    "reason": "The passage explicitly lists vegetable oils, margarine, nuts and seeds, and leafy greens as good sources, and states that vitamin E is added to foods like cereals, which directly supports the statement."
+   }
+  ]
+ },
+ "in-054": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "To prevent bed bugs when traveling, unpack directly into your washing machine after a trip and check your luggage carefully.",
+    "label": "supported",
+    "reason": "The statement accurately reflects the specific advice given in the passage regarding unpacking into a washing machine and checking luggage to prevent bed bugs."
+   },
+   {
+    "text": "When staying in hotels, put your suitcases on luggage racks instead of the floor and check the mattress and headboard for signs of bed bugs.",
+    "label": "supported",
+    "reason": "The statement directly quotes the specific advice given in passage [1] regarding hotel stays and bed bug prevention."
+   },
+   {
+    "text": "Check secondhand furniture for any signs of bed bugs before bringing it home and use a protective cover that encases mattresses and box springs.",
+    "label": "supported",
+    "reason": "The statement directly combines two specific prevention measures explicitly listed in the passage."
+   }
+  ]
+ },
+ "in-055": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "It takes about a month for healthy hair to grow half an inch.",
+    "label": "supported",
+    "reason": "The statement is a direct quote from the first sentence of the second paragraph in passage [1]."
+   }
+  ]
+ },
+ "in-056": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "The symptoms of Tay‑Sachs disease in children are caused by the buildup of a fatty substance in the brain, which destroys nerve cells.",
+    "label": "supported",
+    "reason": "The passage explicitly states that the disease causes a buildup of a fatty substance in the brain, which destroys nerve cells and leads to the described symptoms."
+   }
+  ]
+ },
+ "in-057": {
+  "label": "partial",
+  "statements": [
+   {
+    "text": "People can try complementary and alternative medicine (CAM) alongside standard cancer care, such as acupuncture, chiropractic, and herbal medicines.",
+    "label": "supported",
+    "reason": "The passages explicitly define complementary medicine as being used together with mainstream care and list acupuncture, chiropractic, and herbal medicines as examples of CAM therapies."
+   },
+   {
+    "text": "CAM may also involve breathing or body movements to relax, special foods, supplements, or diets.",
+    "label": "supported",
+    "reason": "The passage explicitly states that some CAM methods focus on breathing or body movements to help relax and that other therapies may use special foods, supplements, or diets."
+   },
+   {
+    "text": "Integrative medicine is the term for using CAM together with mainstream care, and it can help with nausea, pain, and other side effects of treatment.",
+    "label": "partial",
+    "reason": "The passages state that specific methods like acupuncture may help with side effects, but do not support the general claim that integrative medicine itself helps with nausea and pain."
+   },
+   {
+    "text": "People may use CAM to cope with treatment side effects, ease worries, or feel more active in their care.",
+    "label": "supported",
+    "reason": "The passage explicitly lists helping cope with side effects, easing worries, and feeling like doing something more for care as reasons people use CAM."
+   }
+  ]
+ },
+ "in-058": {
+  "label": "partial",
+  "statements": [
+   {
+    "text": "Itching and discharge in the vagina can be caused by a yeast infection (candidiasis) when too much candida grows in the vagina.",
+    "label": "partial",
+    "reason": "The passages state that yeast infections occur when too much candida grows, but they only explicitly link burning, itching, and discharge to allergic reactions to products, not to yeast infections."
+   },
+   {
+    "text": "They can also result from trichomoniasis, a sexually transmitted infection caused by a parasite.",
+    "label": "supported",
+    "reason": "The passage explicitly states that trichomoniasis is a sexually transmitted infection caused by a parasite, which directly supports the descriptive clause in the statement."
+   },
+   {
+    "text": "Allergic or sensitive reactions to products such as vaginal sprays, douches, spermicides, soaps, detergents, or fabric softeners can cause itching, burning, and discharge.",
+    "label": "supported",
+    "reason": "The passage explicitly states that allergic or sensitive reactions to the listed products can cause burning, itching, and discharge."
+   },
+   {
+    "text": "Other factors that can disturb the vaginal balance and lead to itching and discharge include antibiotics, pregnancy, uncontrolled diabetes, corticosteroid medicines, douching, and the use of an intrauterine device (IUD).",
+    "label": "supported",
+    "reason": "The passages explicitly list antibiotics, pregnancy, uncontrolled diabetes, corticosteroids, douching, and IUDs as factors that cause vaginitis or disturb vaginal balance, and state that vaginitis causes itching and discharge."
+   }
+  ]
+ },
+ "in-059": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "Speech problems in children can be caused by hearing disorders and deafness, voice problems such as dysphonia or cleft lip or palate, developmental disabilities, learning disabilities, autism spectrum disorder, brain injury, stroke, or genetic factors.",
+    "label": "supported",
+    "reason": "The passage explicitly lists all the causes mentioned in the statement, including hearing disorders, voice problems, developmental and learning disabilities, autism, brain injury, stroke, and genetic factors, as causes for speech and communication disorders."
+   }
+  ]
+ },
+ "in-060": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "You should contact a health care provider immediately if you have vomiting that lasts longer than 24 hours, blood in the vomit, severe abdominal pain, or severe headache and a stiff neck.",
+    "label": "supported",
+    "reason": "The statement accurately lists the specific conditions under which the passage advises contacting a health care provider immediately."
+   }
+  ]
+ },
+ "in-061": {
+  "label": "partial",
+  "statements": [
+   {
+    "text": "If you think you might have dengue, see a health care provider and mention any recent travel.",
+    "label": "supported",
+    "reason": "The statement is a direct quote from the passage which explicitly advises to see a health care provider and mention recent travel if one suspects dengue."
+   },
+   {
+    "text": "Rest as much as possible, take acetaminophen to control fever and relieve pain, but do not take aspirin or ibuprofen, and drink plenty of fluids to prevent dehydration.",
+    "label": "supported",
+    "reason": "The statement directly quotes the specific treatment recommendations listed in the passage for managing dengue symptoms."
+   },
+   {
+    "text": "If you develop warning signs such as severe abdominal pain, vomiting more than three times in 24 hours, nose or gum bleeding, vomiting blood or blood in stool, or feeling tired, restless, or irritable, seek immediate medical care.",
+    "label": "partial",
+    "reason": "The statement claims that vomiting 'more than three times' is a warning sign, whereas the passage specifies 'at least 3 times', which includes exactly three times."
+   }
+  ]
+ },
+ "in-063": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "Bad breath can be caused by bacteria that build up in the mouth and between teeth, gum disease, dry mouth, cavities, sinusitis, certain foods, smoking, and some diseases or medicines.",
+    "label": "supported",
+    "reason": "The statement accurately lists all the causes of bad breath explicitly mentioned in Passage [1], including bacteria, gum disease, dry mouth, cavities, sinusitis, specific foods, smoking, and diseases or medicines."
+   }
+  ]
+ },
+ "in-064": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "Women with HIV can experience repeated vaginal yeast infections, bacterial vaginosis, and severe pelvic inflammatory disease (PID).",
+    "label": "supported",
+    "reason": "The passage explicitly lists repeated vaginal yeast infections, bacterial vaginosis, and severe pelvic inflammatory disease (PID) as complications for women with HIV."
+   },
+   {
+    "text": "They have a higher risk of cervical cancer, menstrual cycle problems, osteoporosis, and heart disease, especially heart attacks.",
+    "label": "supported",
+    "reason": "The passage explicitly lists a higher risk of cervical cancer, menstrual cycle problems, osteoporosis, and heart disease (especially heart attacks) as complications for women with HIV."
+   },
+   {
+    "text": "Women may enter menopause earlier or have more severe hot flashes, and they may experience more severe side effects from HIV medicines and drug interactions with hormonal birth control.",
+    "label": "supported",
+    "reason": "The passage explicitly lists entering menopause younger or having more severe hot flashes, different and sometimes more severe side effects from HIV medicines, and drug interactions with hormonal birth control as specific problems for women with HIV."
+   },
+   {
+    "text": "They also face the risk of transmitting HIV to their fetus during pregnancy or to their baby during childbirth or breastfeeding.",
+    "label": "supported",
+    "reason": "The passage explicitly lists 'The risk of giving HIV to their fetus while pregnant' and 'The risk of giving HIV to their baby during childbirth or breastfeeding' as problems faced by women with HIV."
+   }
+  ]
+ },
+ "in-065": {
+  "label": "partial",
+  "statements": [
+   {
+    "text": "In acute myeloid leukemia, the bone marrow produces large numbers of abnormal myeloblasts that crowd out healthy blood cells.",
+    "label": "partial",
+    "reason": "The passages state that AML involves abnormal myeloblasts crowding out healthy cells, but they do not explicitly state that the bone marrow produces 'large numbers' of these specific cells (that phrase is used generally for leukemia in passage 1, while passage 2 specifies the cell type without the quantity)."
+   },
+   {
+    "text": "The accumulation of abnormal cells in the marrow and blood can lead to infection, anemia, and easy bleeding.",
+    "label": "supported",
+    "reason": "The passage states that the bone marrow makes abnormal cells and that when these cells crowd out healthy cells, it leads to infection, anemia, and easy bleeding, which directly supports the statement."
+   }
+  ]
+ },
+ "in-066": {
+  "label": "partial",
+  "statements": [
+   {
+    "text": "Follow your diabetes meal plan and eat enough carbohydrates to keep your blood glucose in your target range.",
+    "label": "supported",
+    "reason": "The statement directly mirrors the advice in passage [1] to follow the meal plan and eat enough carbs to keep blood glucose in the target range."
+   },
+   {
+    "text": "Carry a source of fast‑acting carbohydrate, such as glucose tablets or a juice box, in case your blood glucose gets too low.",
+    "label": "supported",
+    "reason": "The statement directly quotes the advice given in passage [1] regarding carrying fast-acting carbohydrates like glucose tablets or juice boxes for low blood glucose."
+   },
+   {
+    "text": "Check your blood glucose before and after physical activity and eat a snack if needed.",
+    "label": "supported",
+    "reason": "The passage explicitly advises checking blood glucose before and after physical activity and states that you may need to eat a snack before the activity."
+   },
+   {
+    "text": "Make sure you take diabetes medicines correctly and adjust them if you often have mild or moderate low blood glucose.",
+    "label": "partial",
+    "reason": "The passage states that a health care team may make changes to medicines, but the statement implies the patient should adjust them themselves, which is not supported."
+   }
+  ]
+ },
+ "in-067": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "Newborns are screened with blood spot tests for inherited disorders, a hearing test, and a skin test for oxygen levels to detect congenital heart defects.",
+    "label": "supported",
+    "reason": "The passage explicitly lists blood tests for inherited disorders, a hearing test, and a skin test for oxygen levels to detect congenital heart defects as part of newborn screening."
+   },
+   {
+    "text": "A pulse oximeter is clipped to the baby's hands or feet to measure blood oxygen, and if low levels are found, further tests are performed to confirm a heart defect.",
+    "label": "supported",
+    "reason": "The passage explicitly states that a pulse oximeter is clipped to the baby's hands or feet to measure blood oxygen and that low levels trigger more tests to determine if the baby has a heart defect."
+   }
+  ]
+ },
+ "in-068": {
+  "label": "partial",
+  "statements": [
+   {
+    "text": "Driving is dangerous when you are impaired by alcohol, legal or illegal drugs, sleepiness, distractions such as using a cell phone or texting, or a medical condition that affects driving.",
+    "label": "supported",
+    "reason": "The passage explicitly states that impaired driving is dangerous and lists alcohol, drugs, sleepiness, distractions, and medical conditions as the specific factors that constitute impairment."
+   },
+   {
+    "text": "Underage drinking increases the risk of driving while impaired, leading to deaths, injuries, and risky behaviors such as drinking and driving.",
+    "label": "partial",
+    "reason": "The passage lists 'drinking and driving' as an example of risky behavior and states that underage drinking causes deaths and injuries, but it does not explicitly state that underage drinking 'increases the risk of driving while impaired' as a distinct causal mechanism separate from the general list of risks."
+   }
+  ]
+ },
+ "in-069": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "Common symptoms of atrial fibrillation include dizziness, fatigue, and a pounding heartbeat.",
+    "label": "supported",
+    "reason": "The passage explicitly states that atrial fibrillation can cause symptoms such as dizziness, fatigue, and a pounding heartbeat."
+   },
+   {
+    "text": "Extreme fatigue is the most common symptom of atrial fibrillation.",
+    "label": "supported",
+    "reason": "The passage explicitly lists 'Extreme fatigue, which is the most common symptom' under the symptoms of atrial fibrillation."
+   }
+  ]
+ },
+ "in-070": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "Soft tissue sarcoma is caused by unknown factors, but risk increases with exposure to certain chemicals, prior radiation therapy, or certain genetic diseases.",
+    "label": "supported",
+    "reason": "The passage explicitly states that the exact cause is unknown and lists exposure to chemicals, radiation therapy, and genetic diseases as factors that increase risk."
+   },
+   {
+    "text": "Treatments for soft tissue sarcoma include surgery to remove the tumor, radiation therapy, chemotherapy, or a combination of these methods.",
+    "label": "supported",
+    "reason": "The passage explicitly states that treatments include surgery, radiation therapy, chemotherapy, or a combination."
+   }
+  ]
+ },
+ "in-071": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "Common risks of coronary artery bypass surgery include arrhythmia, bleeding, heart attack, infection, kidney failure, and stroke.",
+    "label": "supported",
+    "reason": "The passage explicitly lists arrhythmia, bleeding, heart attack, infection, kidney failure, and stroke as risks of coronary artery bypass surgery."
+   }
+  ]
+ },
+ "in-072": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "Make half of your child's plate fruits and vegetables, choose lean protein like meat, nuts, and eggs, serve whole‑grain breads and cereals, and reduce refined grains.",
+    "label": "supported",
+    "reason": "The statement accurately summarizes the specific dietary recommendations listed in passage [1] regarding plate composition, protein sources, and grain choices."
+   },
+   {
+    "text": "Prepare foods by broiling, grilling, or steaming instead of frying, limit fast food and junk food, and offer water or milk instead of sugary drinks.",
+    "label": "supported",
+    "reason": "The statement accurately summarizes the specific dietary recommendations found in passage [1], including cooking methods, limiting junk food, and beverage choices."
+   },
+   {
+    "text": "Learn about your child's nutrient requirements, which change as they age, especially for iron and calcium.",
+    "label": "supported",
+    "reason": "The passage explicitly states to learn about nutrient requirements and notes that some, such as iron and calcium, change as the child ages."
+   },
+   {
+    "text": "A balanced diet includes a variety of foods to provide proteins, carbohydrates, fats, vitamins, minerals, and water, which support health and help maintain a healthy weight and reduce risk of serious health problems.",
+    "label": "supported",
+    "reason": "The passage explicitly lists the nutrients (proteins, carbohydrates, fats, vitamins, minerals, water) and states that good nutrition helps maintain a healthy weight and lowers the risk of serious health problems."
+   }
+  ]
+ },
+ "in-073": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "Symptoms of cholera usually start 2 to 3 days after infection and the most common symptom is watery diarrhea.",
+    "label": "supported",
+    "reason": "The passage explicitly states that symptoms usually start 2 to 3 days after infection and that the most common symptom is watery diarrhea."
+   },
+   {
+    "text": "In severe cases, cholera can cause lots of watery diarrhea, vomiting, and leg cramps, leading to dehydration and shock.",
+    "label": "supported",
+    "reason": "The passage explicitly states that severe cases cause watery diarrhea, vomiting, and leg cramps, and that the resulting loss of body fluids puts the patient at risk for dehydration and shock."
+   }
+  ]
+ },
+ "in-074": {
+  "label": "partial",
+  "statements": [
+   {
+    "text": "You can help manage your rheumatoid arthritis symptoms at home by exercising regularly, monitoring your symptoms, managing stress, following a healthy diet, and avoiding smoking.",
+    "label": "partial",
+    "reason": "The passages list these management strategies specifically for Ankylosing Spondylitis and Arthritis in general, but do not explicitly state they apply to Rheumatoid Arthritis."
+   }
+  ]
+ },
+ "in-075": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "Steatotic liver disease often has no symptoms.",
+    "label": "supported",
+    "reason": "The first sentence of the passage explicitly states, 'Because there are often no symptoms, it's not easy to find steatotic liver disease.'"
+   },
+   {
+    "text": "If symptoms occur, they may include fatigue or discomfort in the upper right side of the abdomen.",
+    "label": "supported",
+    "reason": "The passage explicitly states that if symptoms occur, they may include feeling tired (fatigue) or having discomfort in the upper right side of the abdomen."
+   }
+  ]
+ },
+ "in-076": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "Causes of hearing loss include heredity, diseases such as ear infections and meningitis, trauma, certain medicines, long‑term exposure to loud noise, and aging.",
+    "label": "supported",
+    "reason": "The statement accurately lists the causes of hearing loss explicitly provided in Passage [1]."
+   },
+   {
+    "text": "Hearing loss can be caused by damage to the inner ear or auditory nerve, which is usually permanent, or by problems that prevent sound waves from reaching the inner ear, such as earwax buildup, fluid, or a punctured eardrum.",
+    "label": "supported",
+    "reason": "The statement accurately reflects the passage's description of the two main types of hearing loss, including their causes (inner ear/nerve damage vs. blockage) and the permanence of the first type."
+   },
+   {
+    "text": "Treatments for hearing loss include hearing aids, cochlear implants, special training, certain medicines, and surgery, and in some cases the hearing loss can be reversed with treatment or surgery.",
+    "label": "supported",
+    "reason": "The passages explicitly list the treatments mentioned and state that treatment or surgery can often reverse a specific kind of hearing loss."
+   }
+  ]
+ },
+ "in-077": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "Wear protective equipment such as gloves, long sleeves, knee and elbow pads, or helmets to protect against cuts, bumps and scrapes.",
+    "label": "supported",
+    "reason": "The statement directly mirrors the advice given in passage [1] regarding wearing specific protective equipment to prevent cuts, bumps, and scrapes."
+   },
+   {
+    "text": "If you get a cut or scrape, clean it right away with soap and warm water and put on a bandage to protect it while it heals.",
+    "label": "supported",
+    "reason": "The statement directly mirrors the advice given in passage [1] regarding cleaning cuts with soap and warm water and applying a bandage."
+   },
+   {
+    "text": "When spending time outdoors, wear long sleeves and pants and use insect repellant to prevent insect bites.",
+    "label": "supported",
+    "reason": "The statement is a direct quote from Passage [1], which explicitly advises wearing long sleeves, pants, and using insect repellant when outdoors to prevent insect bites."
+   },
+   {
+    "text": "Use an EPA‑registered insect repellent containing DEET, picaridin or another approved active ingredient, and wear light‑colored protective clothing to reduce tick bites.",
+    "label": "supported",
+    "reason": "The passage explicitly advises wearing insect repellent with DEET, picaridin, or another EPA-registered repellent and wearing light-colored protective clothing to prevent tick bites."
+   }
+  ]
+ },
+ "in-078": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "To reduce snoring, lose weight if you are overweight.",
+    "label": "supported",
+    "reason": "The passage explicitly lists 'Lose weight if you are overweight' as a method to reduce snoring."
+   },
+   {
+    "text": "Cut down or avoid alcohol and other sedatives at bedtime.",
+    "label": "supported",
+    "reason": "The statement is a direct quote from the passage under the section 'To reduce snoring'."
+   },
+   {
+    "text": "Avoid sleeping flat on your back.",
+    "label": "supported",
+    "reason": "The passage explicitly lists 'Don't sleep flat on your back' as a method to reduce snoring."
+   }
+  ]
+ },
+ "in-079": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "You should have a disaster plan to protect yourself during a hurricane.",
+    "label": "supported",
+    "reason": "Passage [1] explicitly states that you can take actions to protect yourself during a hurricane and that you should have a disaster plan."
+   },
+   {
+    "text": "Being prepared can help reduce fear, anxiety, and losses during a hurricane.",
+    "label": "supported",
+    "reason": "Passage [1] explicitly states that being prepared can help reduce fear, anxiety, and losses in the context of hurricanes."
+   },
+   {
+    "text": "If you do experience a disaster, it is normal to feel stressed and you may need help in finding ways to cope.",
+    "label": "supported",
+    "reason": "The statement is a direct quote from Passage [1], which explicitly states that feeling stressed is normal and help may be needed to cope."
+   }
+  ]
+ },
+ "in-080": {
+  "label": "partial",
+  "statements": [
+   {
+    "text": "Options for breast reconstruction after cancer surgery include breast implants filled with saline or silicone gel, or using tissue taken from another part of the body such as the lower abdomen, back, or buttocks.",
+    "label": "supported",
+    "reason": "Passage [2] explicitly states that breast reconstruction methods include implants filled with saline or silicone gel and tissue taken from the lower abdomen, back, or buttocks."
+   },
+   {
+    "text": "Reconstruction can be performed at the same time as the mastectomy or at a later time, depending on factors such as radiation therapy and the type of cancer surgery performed.",
+    "label": "partial",
+    "reason": "The passages support that reconstruction can be immediate or delayed and that radiation therapy is a factor, but they do not mention that the 'type of cancer surgery performed' is a determining factor."
+   }
+  ]
+ },
+ "in-081": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "The amount of protein you need each day depends on your age, sex, health, and level of physical activity.",
+    "label": "supported",
+    "reason": "The passage explicitly states that the amount of protein needed depends on age, sex, health, and level of physical activity."
+   }
+  ]
+ },
+ "in-082": {
+  "label": "partial",
+  "statements": [
+   {
+    "text": "Vaccination is the best way to prevent hepatitis A and B.",
+    "label": "partial",
+    "reason": "The passages state that vaccination is the best way to prevent hepatitis B, but only mention that vaccines exist for hepatitis A without explicitly calling it the 'best' way."
+   },
+   {
+    "text": "To lower your risk of hepatitis B, avoid sharing drug needles, use gloves when touching another person's blood or open sores, ensure tattoo artists or piercers use sterile tools, do not share personal items such as toothbrushes, razors, or nail clippers, and use condoms during sex.",
+    "label": "supported",
+    "reason": "The statement accurately summarizes all the specific prevention methods listed in the passage, including avoiding shared needles, using gloves, ensuring sterile tools, not sharing personal items, and using condoms."
+   }
+  ]
+ },
+ "in-083": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "Air pollution contains solid particles and gases that can be inhaled, increasing the chance of health problems, especially for people with heart or lung disease, older adults, and children.",
+    "label": "supported",
+    "reason": "The passage explicitly states that air pollution is a mixture of solid particles and gases, that inhaling pollutants increases the chance of health problems, and that people with heart or lung disease, older adults, and children are at greater risk."
+   },
+   {
+    "text": "Studies show that living in areas with higher levels of air pollution increases your risk of lung cancer.",
+    "label": "supported",
+    "reason": "The statement is a verbatim match to the sentence found in passage [2]."
+   },
+   {
+    "text": "Air pollution is a lung irritant that can worsen or contribute to diseases such as emphysema, and avoiding it helps prevent these conditions.",
+    "label": "supported",
+    "reason": "The passage explicitly lists air pollution as a lung irritant to avoid for the prevention of emphysema, which directly supports the statement's claims."
+   }
+  ]
+ },
+ "in-084": {
+  "label": "partial",
+  "statements": [
+   {
+    "text": "Sharp chest pain that worsens with breathing can be caused by pleurisy, which is inflammation of the pleura.",
+    "label": "supported",
+    "reason": "The passage explicitly defines pleurisy as inflammation of the pleura that causes sharp pain with breathing, which directly supports the statement."
+   },
+   {
+    "text": "Other pleural disorders such as pneumothorax or hemothorax can also produce sharp chest pain during breathing.",
+    "label": "partial",
+    "reason": "The passages define pneumothorax and hemothorax by the buildup of air or blood, but only explicitly state that pleurisy causes sharp pain with breathing, leaving the claim about pain for the other disorders unsupported."
+   }
+  ]
+ },
+ "in-085": {
+  "label": "partial",
+  "statements": [
+   {
+    "text": "Kids with diabetes can manage their condition by eating a healthy diet and staying at a healthy weight.",
+    "label": "supported",
+    "reason": "Passage [1] explicitly advises children to maintain a healthy weight and eat healthy foods, while Passage [2] confirms that lifestyle changes including diet and weight management are treatments for diabetes."
+   },
+   {
+    "text": "Regular physical activity, such as at least an hour of exercise each day, helps children with diabetes keep a healthy weight and control blood glucose levels.",
+    "label": "partial",
+    "reason": "While the passages support that exercise helps children maintain a healthy weight and that physical activity is part of diabetes management, they do not explicitly state that exercise directly controls blood glucose levels."
+   }
+  ]
+ },
+ "in-086": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "Rehabilitation should begin as soon as possible after a stroke, often while still in the hospital.",
+    "label": "supported",
+    "reason": "The passages state that rehabilitation should begin as soon as possible (within 24 to 48 hours) and that treatment may start while the patient is still in the hospital."
+   }
+  ]
+ },
+ "in-087": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "You can buy over-the-counter hearing aids directly without a hearing exam.",
+    "label": "supported",
+    "reason": "The passage explicitly states that OTC hearing aids can be bought directly and that a hearing exam from a healthcare professional is not required first."
+   }
+  ]
+ },
+ "in-088": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "Warning signs of Reye syndrome after a viral infection include nausea and vomiting, listlessness, personality change such as irritability, combativeness or confusion, delirium, convulsions, and loss of consciousness.",
+    "label": "supported",
+    "reason": "The statement accurately lists the specific symptoms of Reye syndrome mentioned in the passage, including nausea, vomiting, listlessness, personality changes, delirium, convulsions, and loss of consciousness."
+   }
+  ]
+ },
+ "in-089": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "Treatments for arthritis may include medicine or surgery, and can be tailored to improve symptoms and quality of life.",
+    "label": "supported",
+    "reason": "The passage explicitly lists 'medicine or' and 'surgery' as potential treatments and 'improve your' and 'symptoms and quality of life' as the 'provider will work with you to' achieve."
+   },
+   {
+    "text": "Managing arthritis symptoms can involve hot or cold packs, relaxation techniques, and the use of splints, braces, or assistive devices.",
+    "label": "supported",
+    "reason": "The passage explicitly lists hot or cold packs, relaxation techniques, and the use of splints, braces, and/or assistive devices as ways to help manage arthritis symptoms."
+   },
+   {
+    "text": "For rheumatoid arthritis, early treatment can prevent joint damage and may include medicine, lifestyle changes, and surgery, often using a combination of approaches.",
+    "label": "supported",
+    "reason": "The passage explicitly states that early treatment can help prevent joint damage and that treatment can include medicine, lifestyle changes, and surgery, often used in combination."
+   },
+   {
+    "text": "Juvenile arthritis treatment typically involves medicines and physical therapy to maintain movement and reduce swelling and pain.",
+    "label": "supported",
+    "reason": "The passage explicitly states that treatment can include medicines and physical therapy to help maintain movement and reduce swelling and pain."
+   }
+  ]
+ },
+ "in-090": {
+  "label": "partial",
+  "statements": [
+   {
+    "text": "Smoking tobacco harms most organs of the body and is the leading cause of cancer in the United States.",
+    "label": "supported",
+    "reason": "The passage explicitly states that smoking tobacco is the leading cause of cancer in the United States and harms most organs of the body."
+   },
+   {
+    "text": "Smoking can damage blood vessels, making them thicken and grow narrower, which raises blood pressure, increases the risk of blood clots and stroke, and causes the heart to beat faster.",
+    "label": "supported",
+    "reason": "The passage explicitly states that smoking damages blood vessels causing them to thicken and narrow, which makes the heart beat faster, raises blood pressure, and increases the risk of blood clots and stroke."
+   },
+   {
+    "text": "Smoking raises the risk of vision problems such as cataracts and macular degeneration (AMD).",
+    "label": "supported",
+    "reason": "The passage explicitly states that smoking can raise the risk of cataracts and cause macular degeneration (AMD), which directly supports the statement."
+   },
+   {
+    "text": "Smoking during pregnancy increases the risk of pregnancy problems, fetal harm, and sudden infant death syndrome (SIDS).",
+    "label": "partial",
+    "reason": "The passages support the risks of pregnancy problems and SIDS, but do not explicitly mention 'fetal harm' as a distinct claim."
+   },
+   {
+    "text": "Smoking causes addiction to nicotine, a stimulant drug that makes quitting difficult.",
+    "label": "supported",
+    "reason": "Both Passage [1] and Passage [2] explicitly state that smoking causes addiction to nicotine, a stimulant drug, and that this addiction makes it harder to quit."
+   }
+  ]
+ },
+ "in-091": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "Symptoms of aplastic anemia can include fatigue, weakness, dizziness, shortness of breath, and easy bruising or bleeding.",
+    "label": "supported",
+    "reason": "Passage [1] explicitly lists fatigue, weakness, dizziness, shortness of breath, and easy bruising or bleeding as symptoms of aplastic anemia."
+   }
+  ]
+ },
+ "in-092": {
+  "label": "partial",
+  "statements": [
+   {
+    "text": "To keep bones strong, eat a healthy diet rich in calcium and vitamin D, get regular physical activity, limit alcohol, and avoid smoking.",
+    "label": "supported",
+    "reason": "The statement accurately summarizes the specific recommendations for keeping bones strong found in both Passage 1 and Passage 2."
+   },
+   {
+    "text": "Prevent fractures by maintaining bone density through weight‑bearing exercise, strength training, and balance exercises, and by preventing falls with safe footwear and a hazard‑free home.",
+    "label": "supported",
+    "reason": "The passages explicitly list weight-bearing exercise, strength training, balance exercises, safe footwear, and removing tripping hazards as methods to lower fracture risk or treat osteoporosis."
+   },
+   {
+    "text": "If needed, a provider may prescribe medicines to slow bone loss or rebuild bone and may order a bone density scan or fracture risk assessment.",
+    "label": "partial",
+    "reason": "The passages state that the goals of treatment are to slow or stop bone loss, but they do not explicitly state that medicines are prescribed to 'rebuild bone'."
+   },
+   {
+    "text": "Avoid activities that may cause a fracture, such as twisting the spine or bending forward from the waist, and use protective equipment when engaging in sports.",
+    "label": "partial",
+    "reason": "The passages support avoiding twisting and bending activities but do not mention using protective equipment."
+   },
+   {
+    "text": "Use protective equipment and prevent falls by removing tripping hazards, walking carefully on wet or icy surfaces, and choosing appropriate footwear.",
+    "label": "supported",
+    "reason": "The statement accurately summarizes the specific prevention steps listed in the passage, including wearing protective equipment and the three methods for preventing falls."
+   }
+  ]
+ },
+ "in-093": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "A pregnant woman with HIV can pass the virus to her baby.",
+    "label": "supported",
+    "reason": "The passage explicitly states that if a pregnant woman has HIV, there is a risk of passing it to her baby."
+   }
+  ]
+ },
+ "in-094": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "If your child's medicine doesn’t seem to be working, contact your health care provider or pharmacist right away.",
+    "label": "supported",
+    "reason": "The passage explicitly instructs to contact a health care provider or pharmacist right away if the medicine doesn't appear to be working when expected."
+   },
+   {
+    "text": "If a short‑term relief medicine fails during a severe asthma attack, seek medical help immediately.",
+    "label": "supported",
+    "reason": "The passage explicitly states that if a child has a severe attack and short-term relief medicines do not work, one should get medical help right away, which directly supports the statement."
+   }
+  ]
+ },
+ "in-095": {
+  "label": "partial",
+  "statements": [
+   {
+    "text": "Use sunscreen with an SPF of 15 or higher, wear protective clothing, and avoid sunlamps and tanning beds to protect against skin aging.",
+    "label": "supported",
+    "reason": "Passage [1] explicitly lists using sunscreen with an SPF of 15 or higher, wearing protective clothing, and avoiding sunlamps and tanning beds as methods to protect against skin aging."
+   },
+   {
+    "text": "Avoid smoking and stay out of the sun when it is strongest (between 10 a.m. and 2 p.m.) to reduce the development of wrinkles and age spots.",
+    "label": "partial",
+    "reason": "The passages state that smoking contributes to wrinkles and sun exposure causes wrinkles and spots, but they do not explicitly state that avoiding these factors will reduce the development of age spots."
+   }
+  ]
+ },
+ "in-096": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "You can relieve dry mouth from Sjögren's disease by sucking on sugar‑free candy, drinking water often, increasing the humidity in your room, and not smoking.",
+    "label": "supported",
+    "reason": "Passage [1] explicitly lists sucking on sugar-free candy, drinking water often, increasing humidity, and not smoking as ways to relieve symptoms of Sjögren's Disease."
+   },
+   {
+    "text": "Using a humidifier at night and using a mouthwash made for dry mouth can also help reduce dryness.",
+    "label": "supported",
+    "reason": "The passage explicitly lists using a humidifier at night and using a mouthwash made for dry mouth as actions to help relieve dry mouth symptoms."
+   },
+   {
+    "text": "It is important to brush and floss your teeth regularly and see your dentist at least twice a year to prevent tooth decay caused by dry mouth.",
+    "label": "supported",
+    "reason": "Passage [2] explicitly states that dry mouth raises the risk of tooth decay and that it is important to brush, floss, and see a dentist at least twice a year."
+   }
+  ]
+ },
+ "in-097": {
+  "label": "partial",
+  "statements": [
+   {
+    "text": "Signs that a child's behavior problems might be serious include patterns of hostile, aggressive, or disruptive behaviors lasting more than 6 months and not appropriate for the child's age.",
+    "label": "supported",
+    "reason": "The passage explicitly defines behavior disorders as involving a pattern of hostile, aggressive, or disruptive behaviors for more than 6 months that are not appropriate for the child's age."
+   },
+   {
+    "text": "Other warning signs are harming or threatening themselves, other people or pets; damaging or destroying property; lying or stealing; not doing well in school or skipping school; early smoking, drinking or drug use; early sexual activity; frequent tantrums and arguments; and consistent hostility toward authority figures.",
+    "label": "supported",
+    "reason": "The statement accurately lists all the warning signs explicitly mentioned in the passage."
+   },
+   {
+    "text": "Additional serious signs include problems in more than one setting, changes in appetite or sleep, social withdrawal or fear of things previously not feared, returning to behaviors common in younger children such as bedwetting, and signs of being upset such as sadness or tearfulness.",
+    "label": "supported",
+    "reason": "The statement accurately lists the specific warning signs for serious mental health problems in children as detailed in the passage."
+   },
+   {
+    "text": "Self‑destructive behaviors such as head‑banging or suddenly getting hurt often, and repeated thoughts of death, also indicate a serious problem.",
+    "label": "partial",
+    "reason": "The passages list these behaviors as signs of self-destructive behavior but do not explicitly state that they indicate a 'serious problem'."
+   }
+  ]
+ },
+ "in-098": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "Signs of a bone infection include pain in the infected area, chills and fever, swelling, warmth, and redness.",
+    "label": "supported",
+    "reason": "The passage explicitly lists pain, chills and fever, and swelling, warmth, and redness as symptoms of bone infections."
+   },
+   {
+    "text": "A bone infection can be diagnosed with a blood test or imaging test such as an x‑ray.",
+    "label": "supported",
+    "reason": "The passage explicitly states that a blood test or imaging test such as an x-ray can tell if you have a bone infection, which directly supports the claim about diagnosis."
+   }
+  ]
+ },
+ "in-099": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "Corticosteroids can treat arthritis, asthma, autoimmune diseases such as lupus and multiple sclerosis, skin conditions such as eczema and rashes, and some kinds of cancer.",
+    "label": "supported",
+    "reason": "The passage explicitly lists arthritis, asthma, autoimmune diseases (lupus, multiple sclerosis), skin conditions (eczema, rashes), and some kinds of cancer as conditions treated by corticosteroids."
+   },
+   {
+    "text": "Corticosteroids are also the usual treatment for giant cell arteritis.",
+    "label": "supported",
+    "reason": "The passage explicitly states that treatment for giant cell arteritis is usually with corticosteroids, which directly supports the statement."
+   }
+  ]
+ },
+ "in-100": {
+  "label": "partial",
+  "statements": [
+   {
+    "text": "Limit consumption of fish that may contain high levels of mercury, such as mackerel, and choose fish lower in mercury.",
+    "label": "partial",
+    "reason": "While the passages support limiting fish with high mercury levels like mackerel, they do not explicitly advise choosing fish that are lower in mercury."
+   },
+   {
+    "text": "Carefully handle and dispose of products that contain mercury, such as glass thermometers, silver dental fillings, and button batteries.",
+    "label": "supported",
+    "reason": "The passage explicitly states that metallic mercury is used in glass thermometers, silver dental fillings, and button batteries, and advises to carefully handle and dispose of products that contain mercury."
+   },
+   {
+    "text": "Avoid using household products that contain toxic substances like oven and drain cleaners, bleach, pesticides, and motor oil, and use them only as directed to reduce exposure.",
+    "label": "partial",
+    "reason": "While the passage lists the specific products and mentions they contain toxic substances, it does not provide the advice to 'avoid using' them or to 'use them only as directed'."
+   }
+  ]
+ },
+ "in-101": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "Symptoms of chronic bronchitis include frequent coughing or a cough that produces a lot mucus, wheezing, a whistling or squeaky sound when you breathe, shortness of breath especially with physical activity, and tightness in your chest.",
+    "label": "supported",
+    "reason": "The statement accurately lists the specific symptoms of chronic bronchitis as detailed in the final sentence of passage [1]."
+   }
+  ]
+ },
+ "in-102": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "During a CT scan you lie still on a table that slowly passes through the center of a large donut-shaped machine while an x-ray tube rotates around your body to create images.",
+    "label": "supported",
+    "reason": "The statement directly mirrors the text in Passage [1], which states that the patient lies still on a table passing through a donut-shaped machine while an x-ray tube rotates to create images."
+   },
+   {
+    "text": "You may be asked to hold your breath for short periods, change clothes, remove jewelry, and possibly receive a contrast material by liquid, injection, or enema.",
+    "label": "supported",
+    "reason": "The passages explicitly state that patients may be asked to change clothes, remove jewelry, hold their breath, and may receive contrast material via liquid, injection, or enema."
+   },
+   {
+    "text": "After the scan most people can return to normal activities right away, and if contrast was used drinking fluids can help your body clear it.",
+    "label": "supported",
+    "reason": "Passage [1] explicitly states that most people can return to normal activities right away and that drinking fluids helps clear contrast material if it was given."
+   }
+  ]
+ },
+ "in-103": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "Swollen veins around the anus can be caused by too much pressure on the veins, such as from straining during bowel movements, sitting on the toilet for long periods, chronic constipation or diarrhea, a low‑fiber diet, weakening of the supporting tissues in the anus and rectum, aging, pregnancy, or frequently lifting heavy objects.",
+    "label": "supported",
+    "reason": "The statement accurately lists the definition of hemorrhoids and the specific causes provided in Passage [1], including straining, sitting, diet, tissue weakening, aging, pregnancy, and lifting heavy objects."
+   }
+  ]
+ },
+ "in-104": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "Include your name, birth date, blood type, and emergency contact information.",
+    "label": "supported",
+    "reason": "The passage explicitly lists 'Your name, birth date, blood type, and emergency contact information' as items to include in a personal health record."
+   },
+   {
+    "text": "Add the date of your last physical and dates and results of tests and screenings.",
+    "label": "supported",
+    "reason": "The passage explicitly lists 'Date of last physical' and 'Dates and results of tests and screenings' as items to include in a personal health record."
+   },
+   {
+    "text": "Record major illnesses and surgeries with dates, a list of medicines and supplements with dosages and duration, any allergies, chronic diseases, and family illness history.",
+    "label": "supported",
+    "reason": "The statement accurately lists the specific items recommended for inclusion in a personal health record as detailed in the passage."
+   }
+  ]
+ },
+ "in-105": {
+  "label": "partial",
+  "statements": [
+   {
+    "text": "A sore throat can be caused by colds, flu, allergies, mononucleosis, smoking, strep throat, tonsillitis, or GERD.",
+    "label": "partial",
+    "reason": "The passages list colds, flu, allergies, mononucleosis, smoking, strep throat, and tonsillitis as causes of a sore throat, but GERD is only listed as a cause of general throat problems, not specifically a sore throat."
+   },
+   {
+    "text": "Treatment options include sucking on lozenges, drinking lots of liquids, gargling, and over‑the‑counter pain relievers, though children should not take aspirin.",
+    "label": "supported",
+    "reason": "The passage explicitly lists lozenges, liquids, gargling, and over-the-counter pain relievers as treatments and specifically notes that children should not take aspirin."
+   }
+  ]
+ },
+ "in-106": {
+  "label": "partial",
+  "statements": [
+   {
+    "text": "Wash your hands often with soap and water, especially after coughing or sneezing.",
+    "label": "supported",
+    "reason": "The statement directly mirrors the first recommendation listed in passage [1] regarding hand washing with soap and water after coughing or sneezing."
+   },
+   {
+    "text": "Avoid touching your eyes, nose or mouth to reduce germ spread.",
+    "label": "supported",
+    "reason": "The passage explicitly states to avoid touching eyes, nose, or mouth because germs spread this way, which directly supports the statement."
+   },
+   {
+    "text": "Try to avoid close contact with sick people and stay home if you are ill.",
+    "label": "supported",
+    "reason": "The passage explicitly lists 'Trying to avoid close contact with sick people' and 'Staying home from work or school if you are sick' as recommended actions."
+   },
+   {
+    "text": "Cover your nose and mouth with a tissue when you cough or sneeze and dispose of the tissue immediately.",
+    "label": "partial",
+    "reason": "The passage instructs to throw the tissue in the trash but does not specify that it must be done immediately."
+   },
+   {
+    "text": "Get a flu vaccine every year to protect against H1N1 and other flu strains.",
+    "label": "partial",
+    "reason": "The passage supports getting a flu vaccine every year but does not mention H1N1 or other specific flu strains."
+   }
+  ]
+ },
+ "in-107": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "Symptoms of gluten sensitivity include abdominal pain, fatigue, gas, diarrhea, constipation, headaches, joint pain, and rashes.",
+    "label": "supported",
+    "reason": "Passage [1] explicitly lists abdominal pain, fatigue, gas, diarrhea, constipation, headaches, joint pain, and rashes as symptoms of gluten sensitivity."
+   }
+  ]
+ },
+ "in-108": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "Saliva moistens and breaks down the foods you eat, making it easier to chew and swallow.",
+    "label": "supported",
+    "reason": "The passage explicitly states that saliva moistens and breaks down food, making it easier to chew and swallow."
+   },
+   {
+    "text": "Saliva washes away small food pieces from your teeth and gums, helping fight tooth decay.",
+    "label": "supported",
+    "reason": "The passage explicitly states that saliva washes away small food pieces from teeth and gums, which helps fight against tooth decay."
+   },
+   {
+    "text": "Saliva contains minerals such as calcium and phosphate that help fight tooth decay.",
+    "label": "supported",
+    "reason": "The passage explicitly states that saliva contains minerals such as calcium and phosphate, which can help fight tooth decay."
+   },
+   {
+    "text": "Saliva contains antibodies that can fight infections of the mouth and throat.",
+    "label": "supported",
+    "reason": "The passage explicitly states that saliva contains antibodies that can fight against infections of the mouth and throat."
+   }
+  ]
+ },
+ "in-109": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "Treatments for tremor include medicines, Botox injections, and surgery such as deep brain stimulation (DBS).",
+    "label": "supported",
+    "reason": "The passages explicitly list medicines, Botox injections, and surgery (specifically deep brain stimulation) as treatments for tremor."
+   },
+   {
+    "text": "Therapies such as physical, speech-language, and occupational therapy may help control tremor and manage daily challenges.",
+    "label": "supported",
+    "reason": "The passage explicitly states that physical, speech-language, and occupational therapy may help to control tremor and deal with the daily challenges caused by the tremor."
+   }
+  ]
+ },
+ "in-110": {
+  "label": "partial",
+  "statements": [
+   {
+    "text": "Corns and calluses are caused by pressure or friction on your skin, especially where the bony parts of your feet rub against shoes.",
+    "label": "supported",
+    "reason": "The passage explicitly states that corns and calluses are caused by pressure or friction and often appear on feet where bony parts rub against shoes."
+   },
+   {
+    "text": "Wearing shoes that fit better and using non‑medicated pads can help prevent them.",
+    "label": "partial",
+    "reason": "The passage states that these measures may help with existing corns and calluses, but does not explicitly claim they prevent them from forming."
+   },
+   {
+    "text": "Gently rubbing the corn or callus with a washcloth or pumice stone while bathing can reduce its size.",
+    "label": "supported",
+    "reason": "The passage explicitly states that gently rubbing the corn or callus with a washcloth or pumice stone while bathing helps reduce its size."
+   },
+   {
+    "text": "Avoid shaving off the corn or callus to prevent infection.",
+    "label": "supported",
+    "reason": "The passage explicitly states, 'To avoid infection, do not try to shave off the corn or callus,' which directly supports the statement."
+   },
+   {
+    "text": "Always wear well‑fitting shoes and socks or slippers to protect your feet when walking, and avoid walking barefoot, even indoors.",
+    "label": "supported",
+    "reason": "The passage explicitly states to always wear well-fitting shoes and socks or slippers to protect feet and that one should not walk barefoot, even indoors."
+   },
+   {
+    "text": "Use smooth‑inside shoes and avoid seams or pebbles that could rub your skin raw.",
+    "label": "supported",
+    "reason": "The passage explicitly advises ensuring shoes are smooth inside and warns that a seam or pebble could rub your skin raw."
+   }
+  ]
+ },
+ "in-111": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "If a wild animal bites you, wash the wound well with soap and water and then seek medical care promptly.",
+    "label": "supported",
+    "reason": "The passages explicitly advise washing the wound with soap and water and seeking medical care or attention immediately after an animal bite."
+   }
+  ]
+ },
+ "in-112": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "People with life‑threatening injuries receive emergency medical services, which may include on‑scene care by EMTs or paramedics and transport to a hospital emergency room.",
+    "label": "supported",
+    "reason": "The passages confirm that emergency services include EMTs/paramedics providing on-site care and that they usually transport patients to the ER, which is the recommended action for life-threatening problems."
+   },
+   {
+    "text": "Once in the hospital, they may be admitted to a critical care unit (ICU) where a team of specially‑trained providers gives 24‑hour care, monitors vital signs with machines, and administers specialized treatments.",
+    "label": "supported",
+    "reason": "The passage explicitly states that critical care takes place in an ICU where a team of specially-trained providers gives 24-hour care, uses machines to monitor vital signs, and involves specialized treatments."
+   }
+  ]
+ },
+ "in-113": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "Endocarditis is usually caused by germs that get into your bloodstream and travel to your heart, where they attach to the lining or valves and grow, causing infection.",
+    "label": "supported",
+    "reason": "The statement accurately summarizes the causal mechanism and progression of endocarditis described in the first paragraph of the passage."
+   },
+   {
+    "text": "Bacterial infections cause most endocarditis, and fungi can also cause it in people with weakened immune systems.",
+    "label": "supported",
+    "reason": "The passages explicitly state that bacterial infections cause most endocarditis and that fungal infections can cause it, particularly in people with weakened immune systems."
+   }
+  ]
+ },
+ "in-114": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "People drown when they get too much water in their lungs, which can happen in as little as an inch or two of water.",
+    "label": "supported",
+    "reason": "The statement directly combines the first two sentences of passage [1], which state that people drown from water in their lungs and that this can occur in as little as an inch or two of water."
+   }
+  ]
+ },
+ "in-115": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "A teen with severe depression or who is at risk of hurting themselves may need more intensive treatment, such as a psychiatric hospital or a day program.",
+    "label": "supported",
+    "reason": "The statement accurately reflects the passage's assertion that teens with severe depression or self-harm risk may require intensive treatment like psychiatric hospitalization or day programs."
+   }
+  ]
+ },
+ "in-116": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "Treatments for spinal cord injuries may include medicines, braces or traction to stabilize the spine, and surgery.",
+    "label": "supported",
+    "reason": "The statement is a direct quote from the passage, which explicitly lists medicines, braces or traction, and surgery as treatments."
+   },
+   {
+    "text": "Later treatment usually includes medicines and rehabilitation therapy, and mobility aids and assistive devices may help you to get around and do some daily tasks.",
+    "label": "supported",
+    "reason": "The statement is a direct concatenation of the last two sentences of the provided passage."
+   }
+  ]
+ },
+ "in-117": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "A baby can get stuck during delivery when the baby is too big or the mother's pelvis is too small for the baby to move through the birth canal.",
+    "label": "supported",
+    "reason": "The passage explicitly lists 'The baby is too big or your pelvis is too small for the baby to move through the birth canal' as a childbirth problem, which directly supports the statement."
+   },
+   {
+    "text": "Stuck delivery can also occur when the baby is in an abnormal position, such as breech, or when the shoulder becomes stuck after the head has emerged, a condition known as shoulder dystocia.",
+    "label": "supported",
+    "reason": "The passages explicitly list breech position and shoulder dystocia (head out, shoulder stuck) as specific problems with the position of the baby during childbirth."
+   }
+  ]
+ },
+ "in-118": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "Chikungunya joint pain usually lasts about a week, but for some people it may persist for months.",
+    "label": "supported",
+    "reason": "Passage [2] explicitly states that chikungunya symptoms usually last about a week, but for some, the joint pain may last for months, which directly matches the statement."
+   }
+  ]
+ },
+ "in-119": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "Symptoms of pneumocystis pneumonia include fever, cough, trouble breathing, chest pain, chills, and fatigue.",
+    "label": "supported",
+    "reason": "The passage explicitly lists fever, cough, trouble breathing, chest pain, chills, and fatigue as symptoms of pneumocystis pneumonia."
+   }
+  ]
+ },
+ "in-120": {
+  "label": "supported",
+  "statements": [
+   {
+    "text": "Warning signs of melanoma include changes in a mole’s size, shape, color, or feel, such as asymmetry, irregular borders, uneven color, increased diameter, and evolution over time.",
+    "label": "supported",
+    "reason": "The statement accurately summarizes the specific warning signs (size, shape, color, feel, and the ABCDE criteria) explicitly listed in the passage."
+   }
+  ]
+ }
+}

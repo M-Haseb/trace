@@ -1,0 +1,8 @@
+fastapi==0.165.0
+uvicorn==0.55.0
+httpx==0.29.0
+numpy==2.5.5
+faiss-cpu==1.16.0
+fastembed==0.9.1
+# Newer onnxruntime crashes on Windows with older Visual C++ runtimes.
+onnxruntime==1.19.2

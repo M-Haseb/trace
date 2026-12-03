@@ -1,0 +1,6 @@
+.env
+.venv/
+__pycache__/
+.model_cache/
+.pip-cache/
+backend/data/raw/

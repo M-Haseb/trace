@@ -1,0 +1,6 @@
+{
+  "source_file": "mplus_topics_2026-12-01.xml",
+  "model": "BAAI/bge-small-en-v1.5",
+  "topics": 1017,
+  "passages": 2871
+}
