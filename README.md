@@ -2,6 +2,8 @@
 
 Trace answers general health questions. It reads only from [MedlinePlus](https://medlineplus.gov/) health pages. Each sentence in an answer shows which passage it came from. You can open that passage and check it yourself. If the pages do not cover your question, Trace tells you.
 
+**[Try it here](https://trace-frontend-zeta.vercel.app)**
+
 This is a learning project. It is not medical advice. The health information comes from MedlinePlus.gov, run by the U.S. National Library of Medicine. They are not connected to this project and have not approved it.
 
 ![Home page](docs/home.jpg)
