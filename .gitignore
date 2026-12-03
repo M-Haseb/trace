@@ -2,5 +2,7 @@
 .venv/
 __pycache__/
 .model_cache/
+backend/model/
+.vercel/
 .pip-cache/
 backend/data/raw/

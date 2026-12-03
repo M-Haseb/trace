@@ -56,11 +56,13 @@ Use `eval\gen_questions.py` only if you want a new set of questions.
 
 ## Put it online
 
-| Setting | Value |
+The server is set up for Vercel. Import the project and choose `backend` as the Root Directory. The file `vercel.json` handles the build.
+
+Add these settings under Environment Variables.
+
+| Name | Value |
 |---|---|
-| Build command | `pip install -r requirements.txt && python scripts/fetch_model.py` |
-| Start command | `uvicorn app.main:app --host 0.0.0.0 --port $PORT` |
 | `GROQ_API_KEY` | Your key |
 | `ALLOWED_ORIGINS` | The address of your website |
 
-Add the two settings in your host's control panel.
+For the website make a second project and choose `frontend` as the Root Directory. Put the server address in `frontend/config.js`.

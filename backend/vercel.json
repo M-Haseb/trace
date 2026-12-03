@@ -1,0 +1,9 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "python scripts/fetch_model.py --bundle",
+  "functions": {
+    "app/main.py": {
+      "excludeFiles": "{tests/**,eval/**,.model_cache/**,.venv/**,data/raw/**}"
+    }
+  }
+}

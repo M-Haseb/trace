@@ -1,5 +1,6 @@
 """The search index: keyword, embedding and hybrid retrieval over the chunks."""
 import json
+import tempfile
 
 from . import config
 from .chunking import search_text
@@ -7,11 +8,21 @@ from .ranking import BM25, limit_per_page, reciprocal_rank_fusion
 
 METHODS = ("keyword", "embedding", "hybrid")
 CANDIDATES = 30
+MODEL_FILE = "model_optimized.onnx"
 
 
 def load_embedder():
     from fastembed import TextEmbedding
 
+    if (config.MODEL_DIR / MODEL_FILE).exists():
+        # A model packed into the project at build time. Nothing is downloaded and
+        # nothing is written next to it, which suits hosts with a read-only disk.
+        return TextEmbedding(
+            model_name=config.EMBED_MODEL,
+            cache_dir=tempfile.gettempdir(),
+            specific_model_path=str(config.MODEL_DIR),
+            threads=1,
+        )
     return TextEmbedding(
         model_name=config.EMBED_MODEL, cache_dir=str(config.MODEL_CACHE), threads=1
     )

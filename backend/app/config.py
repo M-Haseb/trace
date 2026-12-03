@@ -25,6 +25,7 @@ GROQ_URL = "https://api.groq.com/openai/v1/chat/completions"
 
 EMBED_MODEL = os.environ.get("EMBED_MODEL", "BAAI/bge-small-en-v1.5")
 MODEL_CACHE = ROOT / ".model_cache"
+MODEL_DIR = ROOT / "model"  # filled by scripts/fetch_model.py --bundle when hosting
 INDEX_DIR = ROOT / "data" / "index"
 RAW_DIR = ROOT / "data" / "raw"
 

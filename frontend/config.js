@@ -9,7 +9,9 @@ window.TRACE_CONFIG = {
 
   /* Base URL of the FastAPI service, with no trailing slash.
      Example: "https://trace-api.onrender.com" */
-  API_BASE_URL: "http://localhost:8000",
+  API_BASE_URL: /^(localhost|127\.0\.0\.1)?$/.test(window.location.hostname)
+    ? "http://localhost:8000"                  // running on your own computer
+    : "https://server-address-not-set.invalid", // put the live server address here
 
   /* true  = answers come from mock.js, no server needed.
      false = answers come from API_BASE_URL. Adding ?mock to the address forces mock mode. */
